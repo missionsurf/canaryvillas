@@ -5,9 +5,9 @@ const PRIVATE = [
   "/admin",
   "/api/",
   "/account",
-  "/booking",
+  "/booking/",
   "/*/account",
-  "/*/booking",
+  "/*/booking/",
 ];
 
 export default function robots(): MetadataRoute.Robots {
