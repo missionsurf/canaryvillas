@@ -949,5 +949,59 @@ const es: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "¿Necesito coche de alquiler en Corralejo?", a: "No necesariamente. Corralejo es compacto y llano, y muchos visitantes van a pie o en bici. El coche es útil para las dunas, la costa oeste y El Cotillo, y muchos lo alquilan solo parte de la estancia." },
     ],
   },
+  "winter-sun-long-stay-corralejo": {
+    title: "Sol de invierno en Corralejo: guía para estancias largas y teletrabajo",
+    metaTitle: "Sol de invierno en Corralejo: estancias largas",
+    metaDescription: "¿Escapada de invierno o un mes de teletrabajo en Corralejo? Clima, rutina diaria, internet, consejos y por qué una villa encaja en una estancia larga.",
+    excerpt: "Días suaves, cielos azules y un pueblo tranquilo hacen de Corralejo un lugar ideal para pasar el invierno. Te contamos qué esperar del clima, cómo teletrabajar y cómo planificar una estancia larga.",
+    content: `
+<h2>¿Por qué pasar el invierno en Corralejo?</h2>
+<p>Mientras buena parte del norte de Europa está oscura y húmeda, <strong>Corralejo</strong>, en el extremo norte de Fuerteventura, mantiene un clima suave todo el invierno. Los días suelen ser soleados y agradables, las playas están más tranquilas que en verano y el pueblo sigue con su vida normal: mercados, cafés y un puerto en plena actividad. No sorprende que cada vez más viajeros elijan varias semanas, o todo el invierno, en lugar de una semana rápida.</p>
+<p>Tanto si eres una pareja jubilada que huye del frío, una familia en vacaciones escolares o alguien que puede trabajar con un portátil, una estancia larga cambia las vacaciones. Dejas de tachar visitas de una lista y empiezas a tener tu propia rutina.</p>
+
+<h2>¿Cómo es realmente el clima en invierno?</h2>
+<p>Las fuentes varían un poco, pero coinciden en lo esencial de diciembre a febrero: máximas de unos 20 a 22 °C y noches de unos 14 a 16 °C. La lluvia es escasa y ligera, con apenas unos pocos días de chubascos al mes, y muchos días tienen seis o más horas de sol. El mar está en su punto más frío, entre 19 y 20 °C, así que bañarse sin traje de neopreno es para valientes, aunque mucha gente lo hace igualmente.</p>
+<p>El viento nunca desaparece del todo y puede hacer que las tardes se sientan más frescas de lo que marca el termómetro. Lleva ropa por capas: pantalón corto y camiseta de día, y una chaqueta ligera o un jersey al caer el sol. Para ver el año mes a mes, consulta nuestra guía del <a href="/blog/fuerteventura-weather-best-time-to-visit">clima de Fuerteventura y la mejor época para viajar</a>.</p>
+
+<h2>Teletrabajar desde Corralejo</h2>
+<p>Corralejo se ha convertido en una de las bases más populares de la isla para quienes trabajan en remoto. La fibra está muy extendida en el pueblo y hay varios espacios de coworking, como CoNomad, Hub Fuerteventura y Cofete Coworking. Las velocidades y los precios varían, y una cuota de coworking suele ser un coste mensual moderado, así que conviene consultar los detalles directamente con cada espacio.</p>
+<p>Si piensas trabajar desde tu alojamiento, comprueba la velocidad de internet en lugar de darla por supuesta. Las velocidades anunciadas no siempre coinciden con la realidad, sobre todo fuera del centro. Antes de reservar una estancia larga:</p>
+<ul>
+  <li>Pregunta al anfitrión por el tipo exacto de conexión y, si es posible, por una prueba de velocidad reciente.</li>
+  <li>Ten un plan de datos móviles o una eSIM de reserva para llamadas importantes.</li>
+  <li>Decide qué habitación tiene mejor señal y dónde pondrás tu escritorio.</li>
+  <li>Ten en cuenta el huso horario: Canarias va con la hora de Europa Occidental, una hora menos que la península.</li>
+</ul>
+<p>Trabajar en remoto durante un periodo largo puede tener implicaciones fiscales o de visado según tu nacionalidad y tu empresa, así que consulta las normas vigentes con las autoridades antes de comprometerte.</p>
+
+<h2>Una rutina de invierno que funciona</h2>
+<p>Lo mejor de Corralejo es lo fácil que resulta organizar la vida alrededor del trabajo. Mucha gente empieza con un paseo o una carrera temprana por las dunas y luego se sienta al escritorio por la mañana. La comida puede ser en alguno de los cafés locales y, por la tarde, queda tiempo para la playa o un baño antes de que caiga la luz. Los fines de semana son para explorar: el <a href="/blog/corralejo-dunes-natural-park">Parque Natural de las Dunas de Corralejo</a>, el ferry a Lobos o una escapada a El Cotillo, en la costa oeste.</p>
+<p>El pueblo tiene todo lo necesario para el día a día: supermercados, panaderías, farmacias, gimnasios y mercados semanales. Casi todo se hace a pie o en bici, así que el coche de alquiler es opcional y a menudo solo hace falta una parte de la estancia. Si llegas desde el extranjero, nuestra guía sobre <a href="/blog/getting-to-corralejo-airport-transfer-ferry">cómo llegar a Corralejo desde el aeropuerto</a> repasa las opciones.</p>
+
+<h2>Por qué una villa encaja en una estancia larga</h2>
+<p>Para una semana sirve casi cualquier alojamiento. En un mes o más, el espacio importa. Una villa ofrece una cocina de verdad para cocinar en lugar de comer fuera cada noche, estancias separadas para que alguien pueda hacer una videollamada mientras los demás descansan, y un exterior donde desayunar al sol de invierno. Si viajas en pareja, en familia o con amigos, compartir una villa puede resultar competitivo frente a reservar varias habitaciones de hotel durante el mismo periodo.</p>
+<p>Piensa también en lo práctico: lavadora, un sitio para guardar el equipo deportivo y un rincón tranquilo para trabajar. Nuestra <a href="/blog/villa-vs-hotel-fuerteventura">comparativa entre villa y hotel</a> explica las diferencias con más detalle.</p>
+
+<h2>Consejos para planificar una estancia larga</h2>
+<ul>
+  <li><strong>Reserva con antelación en temporada alta de invierno.</strong> Navidad y las vacaciones de febrero se llenan primero; enero suele tener más disponibilidad.</li>
+  <li><strong>Pregunta por condiciones de larga estancia.</strong> El coste de una reserva larga puede diferir del de una semana estándar, así que escríbenos con tus fechas.</li>
+  <li><strong>Aclara qué incluye.</strong> Pregunta por suministros, ropa de cama, limpieza e internet antes de confirmar.</li>
+  <li><strong>Lleva equipaje variado.</strong> Bañador, un chubasquero ligero, calzado de senderismo y ropa de abrigo para las noches.</li>
+  <li><strong>Sé flexible.</strong> El oleaje invernal puede traer olas más grandes, y los días de viento son buenos para el kitesurf y menos para tumbarse en la playa.</li>
+</ul>
+
+<h2>Empieza a planificar tu escapada de invierno</h2>
+<p>Si te apetece una base soleada para el invierno, echa un vistazo a <a href="/villas">nuestras villas en Corralejo</a> o a las <a href="/villas/corralejo-villas-with-private-pool">villas con piscina privada</a>. Si planeas una reserva larga, <a href="/contact">escríbenos</a> con tus fechas y estaremos encantados de ayudarte.</p>
+<p>¿Listo para escapar del frío? <a href="/villas">Ver nuestras villas y reservar directamente →</a></p>
+`,
+    faqs: [
+      { q: "¿Hace suficiente calor en Corralejo en invierno?", a: "De diciembre a febrero las máximas suelen rondar los 20 a 22 °C, con mucho sol y poca lluvia. Las tardes son más frescas y ventosas, así que conviene llevar capas. El mar está a unos 19 o 20 °C." },
+      { q: "¿Se puede teletrabajar desde Corralejo?", a: "Sí, muchas personas lo hacen. La fibra está muy extendida en el pueblo y hay varios coworkings. La velocidad varía según el alojamiento, así que pregunta por la conexión y ten datos móviles de reserva." },
+      { q: "¿Es mejor una villa que un hotel para una estancia larga?", a: "En estancias de varias semanas, muchos huéspedes prefieren la cocina, el espacio y la privacidad de una villa. En grupo puede salir a buen precio y deja sitio para un puesto de trabajo." },
+      { q: "¿Necesito coche en invierno en Corralejo?", a: "No siempre. El pueblo es llano y compacto y muchos van a pie o en bici. El coche es útil para la costa oeste y playas tranquilas, y puedes alquilarlo solo una parte de la estancia." },
+      { q: "¿Necesito visado o asesoría fiscal para teletrabajar desde España?", a: "Depende de tu nacionalidad, tu empresa y la duración. Las normas cambian, así que consulta fuentes oficiales o a un asesor antes de planear un periodo largo de teletrabajo en el extranjero." },
+    ],
+  },
 };
 export default es;

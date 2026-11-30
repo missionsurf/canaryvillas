@@ -957,5 +957,59 @@ const fr: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Ai-je besoin d'une voiture de location à Corralejo ?", a: "Pas forcément. Corralejo est compacte et plate, et beaucoup de visiteurs se déplacent à pied ou à vélo. Une voiture est utile pour les dunes, la côte ouest et El Cotillo, et beaucoup n'en louent que pour une partie du séjour." },
     ],
   },
+  "winter-sun-long-stay-corralejo": {
+    title: "Soleil d'hiver à Corralejo : guide des longs séjours et du télétravail",
+    metaTitle: "Soleil d'hiver à Corralejo : longs séjours",
+    metaDescription: "Une échappée hivernale ou un mois de télétravail à Corralejo ? Météo, quotidien, internet, conseils et pourquoi une villa convient à un long séjour.",
+    excerpt: "Des journées douces, un ciel bleu et une ville décontractée : Corralejo est idéale pour passer l'hiver. Météo, télétravail et organisation d'un long séjour, voici l'essentiel.",
+    content: `
+<h2>Pourquoi passer l'hiver à Corralejo ?</h2>
+<p>Pendant que le nord de l'Europe grelotte sous la pluie, <strong>Corralejo</strong>, à la pointe nord de Fuerteventura, garde un climat doux tout l'hiver. Les journées sont généralement ensoleillées et agréables, les plages plus calmes qu'en été, et la ville continue de vivre : marchés, cafés, port en activité. Il n'est pas étonnant que de plus en plus de voyageurs choisissent plusieurs semaines, voire tout l'hiver, plutôt qu'une courte semaine.</p>
+<p>Couple de retraités fuyant le froid, famille en vacances scolaires ou télétravailleur avec un simple ordinateur : un long séjour change la nature des vacances. On ne coche plus des visites, on s'installe dans une routine.</p>
+
+<h2>Quel temps fait-il vraiment en hiver ?</h2>
+<p>Les sources varient légèrement, mais s'accordent sur l'essentiel de décembre à février : maximales d'environ 20 à 22 °C et nuits autour de 14 à 16 °C. La pluie est rare et légère, avec seulement quelques jours d'averses par mois, et de nombreux jours offrent six heures de soleil ou plus. La mer est à son plus frais, vers 19 à 20 °C : se baigner sans combinaison demande du courage, même si beaucoup le font.</p>
+<p>Le vent ne disparaît jamais complètement et peut rendre les soirées plus fraîches que ne l'indique le thermomètre. Prévoyez des couches : short et T-shirt le jour, veste légère ou pull une fois le soleil couché. Pour une vue mois par mois, consultez notre guide sur <a href="/blog/fuerteventura-weather-best-time-to-visit">la météo à Fuerteventura et la meilleure période pour partir</a>.</p>
+
+<h2>Télétravailler depuis Corralejo</h2>
+<p>Corralejo est devenue l'une des bases préférées des télétravailleurs sur l'île. La fibre est largement disponible en ville et plusieurs espaces de coworking existent, dont CoNomad, Hub Fuerteventura et Cofete Coworking. Débits et tarifs varient ; un abonnement représente généralement un coût mensuel modéré, mieux vaut donc se renseigner directement auprès de chaque espace.</p>
+<p>Si vous comptez travailler depuis votre hébergement, vérifiez la vitesse d'internet au lieu de la supposer. Les débits annoncés ne correspondent pas toujours à la réalité, surtout en dehors du centre. Avant de réserver un long séjour :</p>
+<ul>
+  <li>Demandez à l'hôte le type exact de connexion et, si possible, un test de débit récent.</li>
+  <li>Gardez un forfait mobile ou une eSIM en secours pour les appels importants.</li>
+  <li>Repérez la pièce où le signal est le meilleur et l'endroit où installer votre bureau.</li>
+  <li>Pensez au fuseau horaire : les Canaries suivent l'heure d'Europe occidentale, une heure de moins qu'en France.</li>
+</ul>
+<p>Travailler à distance sur une longue période peut avoir des conséquences en matière de visa et de fiscalité selon votre nationalité et votre employeur ; renseignez-vous auprès des autorités compétentes avant de vous engager.</p>
+
+<h2>Une routine hivernale qui fonctionne</h2>
+<p>La beauté de Corralejo, c'est la facilité d'organiser sa vie autour du travail. Beaucoup commencent par une marche ou un footing matinal dans les dunes, puis s'installent au bureau pour la matinée. Le déjeuner se prend dans l'un des cafés du coin, puis l'après-midi laisse le temps d'aller sur le sable ou à l'eau avant la tombée du jour. Les week-ends servent à explorer : le <a href="/blog/corralejo-dunes-natural-park">parc naturel des dunes de Corralejo</a>, le ferry vers Lobos ou une escapade à El Cotillo, sur la côte ouest.</p>
+<p>La ville offre tout le nécessaire au quotidien : supermarchés, boulangeries, pharmacies, salles de sport et marchés hebdomadaires. On peut presque tout faire à pied ou à vélo, la voiture de location est donc facultative et souvent utile seulement une partie du séjour. Si vous arrivez de l'étranger, notre guide <a href="/blog/getting-to-corralejo-airport-transfer-ferry">pour rejoindre Corralejo depuis l'aéroport</a> détaille les options.</p>
+
+<h2>Pourquoi une villa convient aux longs séjours</h2>
+<p>Pour une semaine, presque tout hébergement convient. Sur un mois ou plus, l'espace compte. Une villa offre une vraie cuisine pour préparer ses repas plutôt que de manger dehors chaque soir, des pièces séparées pour qu'une personne puisse suivre une visioconférence pendant que les autres se détendent, et un extérieur pour le petit-déjeuner au soleil d'hiver. En couple, en famille ou entre amis, partager une villa peut s'avérer avantageux par rapport à plusieurs chambres d'hôtel sur la même période.</p>
+<p>Pensez aussi au pratique : lave-linge, un endroit pour ranger le matériel de sport et un coin calme pour travailler. Notre <a href="/blog/villa-vs-hotel-fuerteventura">comparatif villa et hôtel</a> détaille les différences.</p>
+
+<h2>Conseils pour organiser un long séjour</h2>
+<ul>
+  <li><strong>Réservez tôt pour la haute saison hivernale.</strong> Les fêtes de fin d'année et les vacances de février se remplissent en premier ; janvier offre souvent plus de choix.</li>
+  <li><strong>Renseignez-vous sur les conditions long séjour.</strong> Le coût d'une longue réservation peut différer d'une semaine standard : contactez-nous avec vos dates.</li>
+  <li><strong>Précisez ce qui est inclus.</strong> Demandez charges, linge, ménage et internet avant de confirmer.</li>
+  <li><strong>Variez votre valise.</strong> Maillot de bain, coupe-vent léger, chaussures de marche et vêtements chauds pour le soir.</li>
+  <li><strong>Restez flexible.</strong> Les houles d'hiver peuvent grossir le surf, et les jours de vent conviennent au kitesurf mais moins à la plage tranquille.</li>
+</ul>
+
+<h2>Préparez votre échappée hivernale</h2>
+<p>Si une base ensoleillée pour l'hiver vous tente, découvrez <a href="/villas">nos villas à Corralejo</a> ou les <a href="/villas/corralejo-villas-with-private-pool">villas avec piscine privée</a>. Pour une réservation longue, <a href="/contact">contactez-nous</a> avec vos dates, nous serons ravis de vous aider.</p>
+<p>Prêt à fuir le froid ? <a href="/villas">Découvrez nos villas et réservez en direct →</a></p>
+`,
+    faqs: [
+      { q: "Fait-il assez chaud à Corralejo en hiver ?", a: "De décembre à février, les maximales tournent généralement autour de 20 à 22 °C, avec beaucoup de soleil et peu de pluie. Les soirées sont plus fraîches et ventées : prévoyez des couches. La mer est à environ 19 ou 20 °C." },
+      { q: "Peut-on télétravailler depuis Corralejo ?", a: "Oui, beaucoup le font. La fibre est largement disponible en ville et plusieurs espaces de coworking existent. Le débit varie selon l'hébergement : renseignez-vous sur la connexion et gardez des données mobiles en secours." },
+      { q: "Une villa vaut-elle mieux qu'un hôtel pour un long séjour ?", a: "Sur plusieurs semaines, beaucoup apprécient la cuisine, l'espace et l'intimité d'une villa. En groupe, elle peut être économique et laisse de la place pour un espace de travail." },
+      { q: "Faut-il une voiture en hiver à Corralejo ?", a: "Pas toujours. La ville est plate et compacte, et beaucoup circulent à pied ou à vélo. La voiture est utile pour la côte ouest et les plages calmes, et on peut ne la louer qu'une partie du séjour." },
+      { q: "Faut-il un visa ou un conseil fiscal pour télétravailler depuis l'Espagne ?", a: "Cela dépend de votre nationalité, de votre employeur et de la durée. Les règles évoluent : vérifiez auprès de sources officielles ou d'un conseiller avant un long séjour de télétravail à l'étranger." },
+    ],
+  },
 };
 export default fr;

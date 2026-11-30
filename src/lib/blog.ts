@@ -1484,6 +1484,67 @@ export const blogPosts: BlogPost[] = [
 <p>Ready to start planning? <a href="/villas">View our villas and book direct →</a></p>
 `,
   },
+  {
+    slug: "winter-sun-long-stay-corralejo",
+    title: "Winter Sun in Corralejo: A Guide to Long Stays and Working Remotely",
+    metaTitle: "Winter Sun in Corralejo: Long Stays & Remote Working",
+    metaDescription: "Planning a winter escape or a month working remotely in Corralejo? Weather, daily routine, internet, costs to expect and why a villa suits a long stay.",
+    excerpt: "Mild days, blue skies and a laid-back town make Corralejo a lovely place to spend the winter. Here is what to expect from the weather, how to work remotely, and how to plan a long stay.",
+    date: "2026-11-30",
+    category: "Travel Tips",
+    heroImage: "https://pnkxfbsjd3gpupqs.public.blob.vercel-storage.com/header-1.jpg",
+    heroAlt: "Corralejo coastline and beach in Fuerteventura, a sunny base for a winter stay",
+    readTime: 6,
+    tags: ["winter sun", "long stays", "remote working", "Corralejo", "Fuerteventura weather", "villa holidays"],
+    faqs: [
+      { q: "Is Corralejo warm enough in winter?", a: "Daytime temperatures are typically around 20 to 22°C from December to February, with plenty of sunshine and little rain. Evenings are cooler and can feel breezy, so bring layers. The sea is cool, at around 19 to 20°C." },
+      { q: "Can I work remotely from Corralejo?", a: "Many people do. Fibre broadband is widely available in town and there are several coworking spaces. Speeds vary from property to property, so ask your host about the connection and consider a mobile data backup for important calls." },
+      { q: "Is a villa better than a hotel for a long stay?", a: "For stays of several weeks, many guests prefer a villa for the kitchen, extra space and privacy, and because it can work out good value when shared between a group. It also gives you room to set up a work area." },
+      { q: "Do I need a car for a winter stay in Corralejo?", a: "Not always. The town is flat and compact, so many visitors walk or cycle. A car is useful for trips to the west coast and quieter beaches, and you can hire one for only part of your stay." },
+      { q: "Do I need a visa or tax advice to work remotely from Spain?", a: "It depends on your nationality, employer and length of stay. Rules change, so check with official sources or a professional adviser before planning an extended period of remote work abroad." },
+    ],
+    content: `
+<h2>Why Spend the Winter in Corralejo?</h2>
+<p>While much of Northern Europe is dark and damp, <strong>Corralejo</strong> at the top of Fuerteventura keeps its mild climate through the winter. Days are typically sunny and pleasantly warm, the beaches are quieter than in summer, and the town carries on as a real, lived-in place with markets, cafés and a working harbour. It is no surprise that more visitors now choose a few weeks, or a whole winter, rather than a quick week away.</p>
+<p>Whether you are a retired couple escaping the cold, a family on a school-holiday break, or someone who can work from a laptop, a longer stay changes the feel of a holiday. You stop ticking off sights and start building a routine.</p>
+
+<h2>What Is the Weather Really Like in Winter?</h2>
+<p>Weather sources vary slightly, but they broadly agree on the picture for December to February. Daytime highs are usually around 20 to 22°C, with nights dropping to roughly 14 to 16°C. Rain is light and infrequent, with only a handful of showery days in a typical month, and many days offer six or more hours of sunshine. The sea is at its coolest, at around 19 to 20°C, so swimming is for the brave without a wetsuit, although plenty of people still take a dip.</p>
+<p>The wind never entirely disappears, and it can make the evenings feel fresher than the thermometer suggests. Pack layers: shorts and T-shirts for the day, plus a light jacket or jumper once the sun goes down. For a month-by-month view, see our guide to <a href="/blog/fuerteventura-weather-best-time-to-visit">Fuerteventura weather and the best time to visit</a>.</p>
+
+<h2>Working Remotely from Corralejo</h2>
+<p>Corralejo has become one of the island's most popular bases for remote workers. Fibre broadband is widely available in the town, and several coworking spaces operate here, including CoNomad, Hub Fuerteventura and Cofete Coworking. Their advertised speeds and prices differ, and a coworking membership is typically a modest monthly cost, so check the details with each space directly.</p>
+<p>If you plan to work from your accommodation, treat internet speed as something to check, not assume. Advertised speeds are not always what you receive in practice, particularly outside the main town. Before you book a long stay:</p>
+<ul>
+  <li>Ask the host for the exact connection type and, if possible, a recent speed test.</li>
+  <li>Keep a mobile data plan or eSIM as a backup for important calls.</li>
+  <li>Work out which room has the best signal and where you will set up a desk.</li>
+  <li>Consider time zones: the Canary Islands run on Western European Time, the same as the UK, which is an hour behind much of mainland Europe.</li>
+</ul>
+<p>Working remotely for an extended period can have visa and tax implications depending on your nationality and employer, so check the current rules with the relevant authorities before you commit to a long period abroad.</p>
+
+<h2>A Winter Routine That Works</h2>
+<p>The beauty of Corralejo is how easy it is to fit life around work. Many people start with an early walk or run along the dunes, then settle at a desk for the morning. Lunch might be at one of the local cafés, then there is time on the sand or a swim in the afternoon before the light fades. Weekends are for exploring: the <a href="/blog/corralejo-dunes-natural-park">Corralejo Dunes Natural Park</a>, the ferry to Lobos, or a drive over to El Cotillo on the west coast.</p>
+<p>The town also has what you need for day-to-day living: supermarkets, bakeries, pharmacies, gyms and the weekly markets. You can walk or cycle to most things, so a hire car is optional, and often only needed for part of the stay. If you are arriving from abroad, our guide on <a href="/blog/getting-to-corralejo-airport-transfer-ferry">getting to Corralejo from the airport</a> covers the options.</p>
+
+<h2>Why a Villa Suits a Long Stay</h2>
+<p>For a week, almost any accommodation will do. Over a month or more, space starts to matter. A villa gives you a proper kitchen so you can cook rather than eat out every night, separate rooms so one person can take a video call while the rest of the household relaxes, and outdoor space for breakfast in the winter sun. If you are travelling with a partner, family or friends, sharing the cost of a villa can compare well with booking several hotel rooms for the same period.</p>
+<p>Think about practicalities too: laundry facilities, somewhere to store sports gear, and a quiet corner for work. Our <a href="/blog/villa-vs-hotel-fuerteventura">villa versus hotel comparison</a> sets out the main differences in more detail.</p>
+
+<h2>Planning Tips for a Long Stay</h2>
+<ul>
+  <li><strong>Book early for the winter peak.</strong> December holidays and February half-term fill first, while January often has more choice.</li>
+  <li><strong>Ask about long-stay arrangements.</strong> Costs for a longer booking can differ from a standard week, so get in touch to talk through your dates.</li>
+  <li><strong>Check what is included.</strong> Ask about utilities, linen, cleaning and the internet before you confirm.</li>
+  <li><strong>Pack for variety.</strong> Beachwear, a light waterproof, walking shoes and warm layers for the evenings.</li>
+  <li><strong>Keep some flexibility.</strong> Winter swells can bring bigger surf, and strong wind days are good for kitesurfing and less so for lying on the beach.</li>
+</ul>
+
+<h2>Start Planning Your Winter Escape</h2>
+<p>If a sunny winter base sounds appealing, have a look at <a href="/villas">our villas in Corralejo</a>, or browse the <a href="/villas/corralejo-villas-with-private-pool">villas with a private pool</a> for a sheltered spot to enjoy the sunshine. If you are planning a longer booking, <a href="/contact">contact us</a> with your dates and we will gladly help.</p>
+<p>Ready to escape the cold? <a href="/villas">View our villas and book direct →</a></p>
+    `,
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

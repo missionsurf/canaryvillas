@@ -982,5 +982,59 @@ const nl: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Heb ik een huurauto nodig in Corralejo?", a: "Niet per se. Corralejo is compact en vlak, en veel gasten lopen of fietsen. Een auto is handig voor de duinen, de westkust en El Cotillo, en veel gasten huren er maar voor een deel van hun verblijf een." },
     ],
   },
+  "winter-sun-long-stay-corralejo": {
+    title: "Winterzon in Corralejo: gids voor lange verblijven en thuiswerken",
+    metaTitle: "Winterzon in Corralejo: lang verblijf & thuiswerken",
+    metaDescription: "Een winterontsnapping of een maand thuiswerken in Corralejo? Weer, dagelijks ritme, internet, tips en waarom een villa past bij een lang verblijf.",
+    excerpt: "Zachte dagen, blauwe luchten en een ontspannen dorp maken Corralejo ideaal om te overwinteren. Dit kun je verwachten van het weer, het thuiswerken en de planning van een lang verblijf.",
+    content: `
+<h2>Waarom overwinteren in Corralejo?</h2>
+<p>Terwijl het in Noord-Europa donker en nat is, houdt <strong>Corralejo</strong> aan de noordpunt van Fuerteventura ook in de winter een zacht klimaat. De dagen zijn meestal zonnig en aangenaam warm, de stranden zijn rustiger dan in de zomer en het dorp leeft gewoon door met markten, cafeetjes en een werkende haven. Geen wonder dat steeds meer bezoekers kiezen voor enkele weken of de hele winter in plaats van een korte week.</p>
+<p>Of je nu een gepensioneerd stel bent dat de kou ontvlucht, een gezin in de schoolvakantie of iemand die met een laptop kan werken: een langer verblijf verandert het karakter van je vakantie. Je vinkt geen bezienswaardigheden meer af, maar bouwt een eigen ritme op.</p>
+
+<h2>Hoe is het weer echt in de winter?</h2>
+<p>De bronnen verschillen een beetje, maar het beeld voor december tot februari is vergelijkbaar: overdag meestal 20 tot 22 °C en 's nachts zo'n 14 tot 16 °C. Regen is schaars en licht, met maar een paar buiige dagen per maand, en veel dagen hebben zes uur zon of meer. De zee is op haar koudst, rond 19 tot 20 °C. Zonder wetsuit zwemmen is voor de dapperen, al doen veel mensen het toch.</p>
+<p>De wind verdwijnt nooit helemaal en kan de avonden frisser laten aanvoelen dan de thermometer aangeeft. Neem laagjes mee: korte broek en T-shirt overdag, een luchtig jasje of trui zodra de zon zakt. Een overzicht per maand vind je in onze gids over <a href="/blog/fuerteventura-weather-best-time-to-visit">het weer op Fuerteventura en de beste reistijd</a>.</p>
+
+<h2>Thuiswerken vanuit Corralejo</h2>
+<p>Corralejo is een van de populairste uitvalsbasissen van het eiland voor mensen die op afstand werken. Glasvezel is in het dorp breed beschikbaar en er zijn meerdere coworkingruimtes, waaronder CoNomad, Hub Fuerteventura en Cofete Coworking. Snelheden en prijzen verschillen; een lidmaatschap kost doorgaans een bescheiden bedrag per maand, dus vraag de details rechtstreeks bij de ruimte na.</p>
+<p>Wil je vanuit je accommodatie werken, controleer dan de internetsnelheid in plaats van die aan te nemen. Geadverteerde snelheden komen niet altijd overeen met de praktijk, zeker buiten het centrum. Voordat je een lang verblijf boekt:</p>
+<ul>
+  <li>Vraag de verhuurder naar het precieze type verbinding en zo mogelijk een recente speedtest.</li>
+  <li>Houd een mobiel databundel of eSIM achter de hand voor belangrijke gesprekken.</li>
+  <li>Bedenk in welke ruimte het signaal het best is en waar je bureau komt te staan.</li>
+  <li>Denk aan de tijdzone: de Canarische Eilanden gebruiken West-Europese tijd, een uur eerder dan in Nederland.</li>
+</ul>
+<p>Langdurig op afstand werken kan, afhankelijk van je nationaliteit en werkgever, gevolgen hebben voor visum en belasting. Controleer de actuele regels bij de bevoegde instanties voordat je je vastlegt.</p>
+
+<h2>Een winterritme dat werkt</h2>
+<p>Het mooie van Corralejo is dat je het leven gemakkelijk rond je werk kunt plannen. Veel mensen beginnen met een vroege wandeling of hardloopronde door de duinen en zitten daarna de ochtend aan hun bureau. De lunch is in een van de lokale cafés, en 's middags is er tijd voor het strand of een duik voordat het licht verdwijnt. Weekenden zijn om te ontdekken: het <a href="/blog/corralejo-dunes-natural-park">natuurpark Duinen van Corralejo</a>, de veerboot naar Lobos of een tochtje naar El Cotillo aan de westkust.</p>
+<p>Het dorp heeft alles voor het dagelijks leven: supermarkten, bakkers, apotheken, sportscholen en weekmarkten. Bijna alles bereik je te voet of per fiets, dus een huurauto is optioneel en vaak maar voor een deel van je verblijf nodig. Kom je vanuit het buitenland, lees dan onze gids over <a href="/blog/getting-to-corralejo-airport-transfer-ferry">hoe je vanaf het vliegveld in Corralejo komt</a>.</p>
+
+<h2>Waarom een villa past bij een lang verblijf</h2>
+<p>Voor een week voldoet bijna elke accommodatie. Bij een maand of langer telt ruimte. Een villa biedt een echte keuken om zelf te koken in plaats van elke avond uit eten te gaan, aparte ruimtes zodat iemand kan videobellen terwijl de rest ontspant, en een buitenruimte voor ontbijt in de winterzon. Reis je met je partner, gezin of vrienden, dan kan een villa delen gunstig uitpakken ten opzichte van meerdere hotelkamers voor dezelfde periode.</p>
+<p>Denk ook aan praktische zaken: wasmogelijkheid, plek voor sportspullen en een rustig hoekje om te werken. In onze <a href="/blog/villa-vs-hotel-fuerteventura">vergelijking tussen villa en hotel</a> lees je de verschillen uitgebreider.</p>
+
+<h2>Tips voor het plannen van een lang verblijf</h2>
+<ul>
+  <li><strong>Boek vroeg voor het winterhoogseizoen.</strong> Kerst en de voorjaarsvakantie in februari raken het eerst vol; januari heeft vaak meer keuze.</li>
+  <li><strong>Vraag naar voorwaarden voor lange verblijven.</strong> De kosten van een lange boeking kunnen afwijken van een standaardweek, dus neem contact op met je data.</li>
+  <li><strong>Check wat inbegrepen is.</strong> Vraag naar energie, linnengoed, schoonmaak en internet voordat je bevestigt.</li>
+  <li><strong>Pak gevarieerd in.</strong> Zwemkleding, een lichte regenjas, wandelschoenen en warme kleding voor 's avonds.</li>
+  <li><strong>Blijf flexibel.</strong> Wintergolven kunnen voor grotere branding zorgen, en winderige dagen zijn goed voor kitesurfen en minder voor liggen op het strand.</li>
+</ul>
+
+<h2>Begin met plannen van je winterontsnapping</h2>
+<p>Klinkt een zonnige winterbasis aantrekkelijk? Bekijk dan <a href="/villas">onze villa's in Corralejo</a> of de <a href="/villas/corralejo-villas-with-private-pool">villa's met privézwembad</a>. Plan je een langere boeking, <a href="/contact">neem dan contact met ons op</a> met je data, dan helpen we je graag.</p>
+<p>Klaar om de kou te ontvluchten? <a href="/villas">Bekijk onze villa's en boek direct →</a></p>
+`,
+    faqs: [
+      { q: "Is het in Corralejo 's winters warm genoeg?", a: "Van december tot februari is het overdag meestal 20 tot 22 °C, met veel zon en weinig regen. 's Avonds is het koeler en winderig, dus neem laagjes mee. De zee is ongeveer 19 tot 20 °C." },
+      { q: "Kan ik vanuit Corralejo thuiswerken?", a: "Ja, veel mensen doen dat. Glasvezel is breed beschikbaar in het dorp en er zijn meerdere coworkingruimtes. De snelheid verschilt per accommodatie, dus vraag naar de verbinding en houd mobiele data achter de hand." },
+      { q: "Is een villa beter dan een hotel voor een lang verblijf?", a: "Bij een verblijf van meerdere weken waarderen veel gasten de keuken, ruimte en privacy van een villa. In een groep kan het gunstig uitpakken en er is plek voor een werkplek." },
+      { q: "Heb ik in de winter een auto nodig in Corralejo?", a: "Niet altijd. Het dorp is vlak en compact en veel mensen lopen of fietsen. Een auto is handig voor de westkust en rustige stranden en je kunt hem ook maar voor een deel van je verblijf huren." },
+      { q: "Heb ik een visum of belastingadvies nodig om vanuit Spanje te werken?", a: "Dat hangt af van je nationaliteit, werkgever en verblijfsduur. Regels veranderen, dus check officiële bronnen of een adviseur voordat je langere tijd op afstand vanuit het buitenland werkt." },
+    ],
+  },
 };
 export default nl;

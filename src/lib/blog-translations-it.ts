@@ -937,5 +937,59 @@ const it: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Serve un'auto a noleggio a Corralejo?", a: "Non necessariamente. Corralejo è compatta e pianeggiante, e molti visitatori si spostano a piedi o in bici. L'auto è utile per le dune, la costa occidentale ed El Cotillo, e molti la noleggiano solo per una parte del soggiorno." },
     ],
   },
+  "winter-sun-long-stay-corralejo": {
+    title: "Sole d'inverno a Corralejo: guida a soggiorni lunghi e lavoro da remoto",
+    metaTitle: "Sole d'inverno a Corralejo: soggiorni lunghi",
+    metaDescription: "Una fuga invernale o un mese di lavoro da remoto a Corralejo? Meteo, vita quotidiana, internet, consigli e perché una villa è l'ideale per un soggiorno lungo.",
+    excerpt: "Giornate miti, cielo azzurro e un paese tranquillo: Corralejo è un posto splendido per svernare. Ecco meteo, lavoro da remoto e consigli per organizzare un soggiorno lungo.",
+    content: `
+<h2>Perché trascorrere l'inverno a Corralejo?</h2>
+<p>Mentre gran parte del Nord Europa è buia e umida, <strong>Corralejo</strong>, all'estremità settentrionale di Fuerteventura, conserva un clima mite per tutto l'inverno. Le giornate sono in genere soleggiate e piacevoli, le spiagge più tranquille che in estate e il paese continua la sua vita di sempre, con mercati, caffè e un porto attivo. Non sorprende che sempre più viaggiatori scelgano alcune settimane, o l'intero inverno, al posto di una breve settimana.</p>
+<p>Che siate una coppia di pensionati in fuga dal freddo, una famiglia in vacanza scolastica o qualcuno che può lavorare con un portatile, un soggiorno lungo cambia il carattere della vacanza. Non si spuntano più le attrazioni: si costruisce una routine.</p>
+
+<h2>Che tempo fa davvero in inverno?</h2>
+<p>Le fonti variano leggermente, ma concordano sul quadro generale da dicembre a febbraio: massime di circa 20-22 °C e notti intorno ai 14-16 °C. La pioggia è scarsa e leggera, con pochi giorni di rovesci al mese, e molte giornate offrono sei o più ore di sole. Il mare è al suo punto più fresco, intorno ai 19-20 °C: fare il bagno senza muta è da coraggiosi, anche se molti lo fanno comunque.</p>
+<p>Il vento non scompare mai del tutto e può far sembrare le sere più fresche di quanto indichi il termometro. Portate abiti a strati: pantaloncini e magliette di giorno, una giacca leggera o un maglione al tramonto. Per una visione mese per mese, leggete la nostra guida su <a href="/blog/fuerteventura-weather-best-time-to-visit">meteo a Fuerteventura e periodo migliore per viaggiare</a>.</p>
+
+<h2>Lavorare da remoto da Corralejo</h2>
+<p>Corralejo è diventata una delle basi più popolari dell'isola per chi lavora da remoto. La fibra è molto diffusa in paese e ci sono diversi spazi di coworking, tra cui CoNomad, Hub Fuerteventura e Cofete Coworking. Velocità e prezzi variano, e un abbonamento ha di solito un costo mensile contenuto: meglio chiedere i dettagli direttamente a ciascuno spazio.</p>
+<p>Se pensate di lavorare dall'alloggio, verificate la velocità di internet anziché darla per scontata. Le velocità pubblicizzate non sempre corrispondono alla realtà, soprattutto fuori dal centro. Prima di prenotare un soggiorno lungo:</p>
+<ul>
+  <li>Chiedete all'host il tipo esatto di connessione e, se possibile, un recente speed test.</li>
+  <li>Tenete un piano dati mobile o una eSIM di riserva per le chiamate importanti.</li>
+  <li>Individuate la stanza con il segnale migliore e dove sistemare la scrivania.</li>
+  <li>Considerate il fuso orario: le Canarie seguono l'ora dell'Europa occidentale, un'ora indietro rispetto all'Italia.</li>
+</ul>
+<p>Lavorare da remoto per lunghi periodi può avere implicazioni fiscali e di visto a seconda della cittadinanza e del datore di lavoro: verificate le regole in vigore con le autorità competenti prima di impegnarvi.</p>
+
+<h2>Una routine invernale che funziona</h2>
+<p>Il bello di Corralejo è la facilità con cui si organizza la vita intorno al lavoro. Molti iniziano con una passeggiata o una corsa mattutina tra le dune, poi si siedono alla scrivania per la mattinata. Il pranzo si fa in uno dei caffè locali, poi resta tempo per la spiaggia o un bagno prima che la luce svanisca. I fine settimana servono a esplorare: il <a href="/blog/corralejo-dunes-natural-park">Parco Naturale delle Dune di Corralejo</a>, il traghetto per Lobos o una gita a El Cotillo, sulla costa occidentale.</p>
+<p>Il paese offre tutto per la vita quotidiana: supermercati, panetterie, farmacie, palestre e mercati settimanali. Quasi tutto si raggiunge a piedi o in bici, quindi l'auto a noleggio è facoltativa e spesso serve solo per una parte del soggiorno. Se arrivate dall'estero, la nostra guida su <a href="/blog/getting-to-corralejo-airport-transfer-ferry">come arrivare a Corralejo dall'aeroporto</a> illustra le opzioni.</p>
+
+<h2>Perché una villa è adatta a un soggiorno lungo</h2>
+<p>Per una settimana va bene quasi ogni sistemazione. Per un mese o più, lo spazio conta. Una villa offre una vera cucina per cucinare invece di mangiare fuori ogni sera, ambienti separati perché qualcuno possa fare una videochiamata mentre gli altri si rilassano, e uno spazio esterno per la colazione al sole invernale. Se viaggiate in coppia, in famiglia o con amici, dividere una villa può risultare conveniente rispetto a prenotare più camere d'albergo per lo stesso periodo.</p>
+<p>Pensate anche agli aspetti pratici: lavatrice, un posto per l'attrezzatura sportiva e un angolo tranquillo per lavorare. Il nostro <a href="/blog/villa-vs-hotel-fuerteventura">confronto tra villa e hotel</a> spiega meglio le differenze.</p>
+
+<h2>Consigli per organizzare un soggiorno lungo</h2>
+<ul>
+  <li><strong>Prenotate presto per l'alta stagione invernale.</strong> Natale e le vacanze di febbraio si riempiono per primi; gennaio ha spesso più scelta.</li>
+  <li><strong>Chiedete condizioni per soggiorni lunghi.</strong> Il costo di una prenotazione lunga può differire da quello di una settimana standard: scriveteci con le vostre date.</li>
+  <li><strong>Verificate cosa è incluso.</strong> Chiedete di utenze, biancheria, pulizie e internet prima di confermare.</li>
+  <li><strong>Preparate una valigia varia.</strong> Costume, giacca leggera impermeabile, scarpe da trekking e abiti caldi per la sera.</li>
+  <li><strong>Restate flessibili.</strong> Le mareggiate invernali portano onde più grandi, e i giorni ventosi sono ottimi per il kitesurf ma meno per il relax in spiaggia.</li>
+</ul>
+
+<h2>Iniziate a progettare la vostra fuga invernale</h2>
+<p>Se una base soleggiata per l'inverno vi attira, date un'occhiata alle <a href="/villas">nostre ville a Corralejo</a> o alle <a href="/villas/corralejo-villas-with-private-pool">ville con piscina privata</a>. Per una prenotazione lunga <a href="/contact">contattateci</a> con le vostre date: saremo felici di aiutarvi.</p>
+<p>Pronti a lasciare il freddo? <a href="/villas">Scoprite le nostre ville e prenotate direttamente →</a></p>
+`,
+    faqs: [
+      { q: "A Corralejo fa abbastanza caldo in inverno?", a: "Da dicembre a febbraio le massime sono in genere intorno ai 20-22 °C, con molto sole e poca pioggia. Le sere sono più fresche e ventose, quindi servono abiti a strati. Il mare è a circa 19-20 °C." },
+      { q: "Si può lavorare da remoto da Corralejo?", a: "Sì, in molti lo fanno. La fibra è diffusa in paese e ci sono vari spazi di coworking. La velocità varia da alloggio ad alloggio: chiedete della connessione e tenete dati mobili di riserva." },
+      { q: "Per un soggiorno lungo è meglio una villa o un hotel?", a: "Per diverse settimane molti ospiti preferiscono cucina, spazi e privacy di una villa. In gruppo può essere conveniente e lascia spazio per una postazione di lavoro." },
+      { q: "Serve l'auto in inverno a Corralejo?", a: "Non sempre. Il paese è pianeggiante e compatto e molti si muovono a piedi o in bici. L'auto è utile per la costa occidentale e le spiagge tranquille e si può noleggiare solo per una parte del soggiorno." },
+      { q: "Servono visto o consulenza fiscale per lavorare da remoto dalla Spagna?", a: "Dipende da cittadinanza, datore di lavoro e durata. Le regole cambiano: verificate presso fonti ufficiali o un consulente prima di pianificare un lungo periodo di lavoro all'estero." },
+    ],
+  },
 };
 export default it;
