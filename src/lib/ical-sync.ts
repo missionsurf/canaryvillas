@@ -127,7 +127,8 @@ export async function generateIcal(villaId: string, villaName: string) {
   const IcalGenerator = (await import("ical-generator")).default;
 
   const bookings = await prisma.booking.findMany({
-    where: { villaId, status: { in: ["confirmed", "pending"] } },
+    // Airbnb stays are left out: Airbnb and Beds24 already get them from Airbnb, and re-exporting them shows up as duplicate bookings.
+    where: { villaId, status: { in: ["confirmed", "pending"] }, source: { not: "airbnb" } },
   });
 
   const cal = IcalGenerator({ name: `Canary Villas — ${villaName}` });
@@ -136,8 +137,8 @@ export async function generateIcal(villaId: string, villaName: string) {
     cal.createEvent({
       start: b.checkIn,
       end: b.checkOut,
-      summary: b.source === "airbnb" ? "BLOCKED — Airbnb" : `BLOCKED — ${b.guestName}`,
-      description: b.source === "airbnb" ? "Airbnb reservation" : `Booking ref: ${b.id}`,
+      summary: `BLOCKED — ${b.guestName}`,
+      description: `Booking ref: ${b.id}`,
     });
   }
 
