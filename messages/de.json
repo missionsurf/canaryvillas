@@ -45,8 +45,8 @@
       "bestPriceDesc": "Direkt buchen und weniger zahlen als auf jeder OTA-Plattform. Keine Provisionsaufschläge.",
       "local": "Lokales Team vor Ort",
       "localDesc": "Wir sind in Corralejo ansässig. Rufen Sie uns jederzeit vor oder während Ihres Aufenthalts an.",
-      "secure": "Sichere Kartenzahlungen",
-      "secureDesc": "Stripe-gesicherter Checkout. Ihre Zahlung ist geschützt und vollständig verschlüsselt."
+      "secure": "Sichere Zahlung per Überweisung oder PayPal",
+      "secureDesc": "Zahlen Sie per Banküberweisung oder PayPal direkt an uns – keine Kartengebühren, kein Vermittler."
     },
     "reviews": {
       "heading": "Was unsere Gäste sagen",

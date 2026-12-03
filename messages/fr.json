@@ -45,8 +45,8 @@
       "bestPriceDesc": "Réservez directement et payez moins que sur n'importe quelle OTA. Aucune commission de plateforme ajoutée.",
       "local": "Équipe Locale sur Place",
       "localDesc": "Nous sommes basés à Corralejo. Appelez-nous à tout moment avant ou pendant votre séjour.",
-      "secure": "Paiements par Carte Sécurisés",
-      "secureDesc": "Paiement sécurisé par Stripe. Votre paiement est protégé et entièrement crypté."
+      "secure": "Paiement sécurisé par virement ou PayPal",
+      "secureDesc": "Réglez par virement bancaire ou PayPal directement auprès de nous — sans frais de carte ni intermédiaire."
     },
     "reviews": {
       "heading": "Ce que disent nos clients",

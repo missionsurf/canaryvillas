@@ -45,8 +45,8 @@
       "bestPriceDesc": "Prenota direttamente e paga meno di qualsiasi OTA. Nessuna commissione di piattaforma aggiunta.",
       "local": "Team Locale",
       "localDesc": "Siamo a Corralejo. Chiamateci in qualsiasi momento prima o durante il vostro soggiorno.",
-      "secure": "Pagamenti con Carta Sicuri",
-      "secureDesc": "Checkout con Stripe. Il vostro pagamento è protetto e completamente crittografato."
+      "secure": "Pagamento sicuro con bonifico o PayPal",
+      "secureDesc": "Pagate con bonifico bancario o PayPal direttamente a noi: nessuna commissione sulla carta, nessun intermediario."
     },
     "reviews": {
       "heading": "Cosa dicono i nostri ospiti",

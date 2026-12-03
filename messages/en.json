@@ -45,8 +45,8 @@
       "bestPriceDesc": "Book direct and pay less than any OTA. No platform commission added to your price.",
       "local": "Local Team on the Ground",
       "localDesc": "We're based in Corralejo. Call us any time before or during your stay.",
-      "secure": "Secure Card Payments",
-      "secureDesc": "Stripe-powered checkout. Your payment is protected and fully encrypted."
+      "secure": "Secure Bank Transfer or PayPal",
+      "secureDesc": "Pay by bank transfer or PayPal directly to us — no card fees, no middleman."
     },
     "reviews": {
       "heading": "What Our Guests Say",

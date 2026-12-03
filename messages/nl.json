@@ -45,8 +45,8 @@
       "bestPriceDesc": "Boek direct en betaal minder dan via welk boekingsplatform dan ook. Geen commissie.",
       "local": "Lokaal Team ter Plaatse",
       "localDesc": "Wij zijn gevestigd in Corralejo. Bel ons altijd voor of tijdens uw verblijf.",
-      "secure": "Veilige Kaartbetalingen",
-      "secureDesc": "Stripe-betaling. Uw betaling is beveiligd en volledig versleuteld."
+      "secure": "Veilig betalen per overschrijving of PayPal",
+      "secureDesc": "Betaal per bankoverschrijving of PayPal rechtstreeks aan ons – geen kaartkosten, geen tussenpersoon."
     },
     "reviews": {
       "heading": "Wat onze gasten zeggen",

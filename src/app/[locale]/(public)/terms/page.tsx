@@ -13,7 +13,7 @@ export default function TermsPage() {
     <div className="pt-20 min-h-screen bg-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <h1 className="text-3xl font-extrabold text-gray-900 mb-2">Terms &amp; Conditions</h1>
-        <p className="text-gray-400 text-sm mb-10">Last updated: 1 May 2025</p>
+        <p className="text-gray-400 text-sm mb-10">Last updated: 3 December 2026</p>
 
         <div className="prose prose-gray max-w-none">
           <h2>1. Definitions</h2>
@@ -22,9 +22,9 @@ export default function TermsPage() {
           <h2>2. Booking &amp; payment</h2>
           <ul>
             <li>A booking is confirmed once a deposit (or full payment) has been received and you have received a written booking confirmation from us.</li>
-            <li>A deposit of 30% of the total rental cost is due at booking. The remaining balance is due 60 days before arrival.</li>
-            <li>Bookings made within 60 days of arrival require full payment at time of booking.</li>
-            <li>All payments are in Euros (EUR) and processed securely via Stripe.</li>
+            <li>A deposit of 50% of the total rental cost is due at booking. The remaining balance is due 6 weeks (42 days) before arrival.</li>
+            <li>Bookings made within 6 weeks of arrival require full payment at time of booking.</li>
+            <li>All payments are in Euros (EUR) and made by bank transfer or PayPal.</li>
           </ul>
 
           <h2>3. Cancellation &amp; refunds</h2>
