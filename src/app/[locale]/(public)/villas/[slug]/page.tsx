@@ -56,7 +56,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 function VillaSchema({ villa }: { villa: Awaited<ReturnType<typeof getVillaBySlug>> }) {
   if (!villa) return null;
 
-  const photos = villa.images.slice(0, 8).map((url) => ({
+  // Google's vacation rental listing wants at least 8 photos, so send them all (capped to keep the page light).
+  const photos = villa.images.slice(0, 20).map((url) => ({
     "@type": "ImageObject",
     url,
     width: 1200,
@@ -70,7 +71,26 @@ function VillaSchema({ villa }: { villa: Awaited<ReturnType<typeof getVillaBySlu
   const schema = {
     "@context": "https://schema.org",
     "@type": "VacationRental",
+    // identifier, containsPlace, additionalType and top-level latitude/longitude are what Google's
+    // vacation rental rich results require; without them Search Console marks the listing invalid.
+    identifier: villa.id,
+    additionalType: villa.slug.includes("bungalow") ? "Bungalow" : "Villa",
     name: villa.name,
+    latitude: villa.latitude ?? undefined,
+    longitude: villa.longitude ?? undefined,
+    containsPlace: {
+      "@type": "Accommodation",
+      additionalType: "EntirePlace",
+      numberOfBedrooms: villa.bedrooms,
+      numberOfBathroomsTotal: villa.bathrooms,
+      numberOfRooms: villa.bedrooms + villa.bathrooms,
+      occupancy: { "@type": "QuantitativeValue", value: villa.maxGuests },
+      amenityFeature: villa.amenities.map((a) => ({
+        "@type": "LocationFeatureSpecification",
+        name: a,
+        value: true,
+      })),
+    },
     description: villa.description,
     url: `https://www.canaryvillas.com/villas/${villa.slug}`,
     image: photos,
