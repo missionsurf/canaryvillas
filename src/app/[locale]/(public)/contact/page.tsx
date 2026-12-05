@@ -6,9 +6,23 @@ import ContactForm from "@/components/ContactForm";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "contact" });
+  const BASE = "https://www.canaryvillas.com";
+  const prefix = locale === "en" ? "" : `/${locale}`;
   return {
     title: t("heading"),
     description: "Get in touch with Canary Villas for bookings, questions, or more information about our properties in Fuerteventura.",
+    alternates: {
+      canonical: `${BASE}${prefix}/contact`,
+      languages: {
+        en: `${BASE}/contact`,
+        de: `${BASE}/de/contact`,
+        es: `${BASE}/es/contact`,
+        fr: `${BASE}/fr/contact`,
+        nl: `${BASE}/nl/contact`,
+        it: `${BASE}/it/contact`,
+        "x-default": `${BASE}/contact`,
+      },
+    },
   };
 }
 
