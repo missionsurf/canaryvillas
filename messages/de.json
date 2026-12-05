@@ -79,7 +79,15 @@
     "baths": "{n} Bad",
     "upTo": "Bis zu {n} Pers.",
     "noVillas": "Derzeit keine Villen verfügbar.",
-    "checkBack": "Bitte schauen Sie bald wieder vorbei oder kontaktieren Sie uns direkt."
+    "checkBack": "Bitte schauen Sie bald wieder vorbei oder kontaktieren Sie uns direkt.",
+    "browseTitle": "Nach Urlaubsart stöbern",
+    "browseSub": "Finden Sie die perfekte Villa für Ihre Reise nach Corralejo, Fuerteventura.",
+    "beachfront": "Villen direkt am Strand",
+    "beachfrontSub": "Direkter Strandzugang, Atlantikblick",
+    "kite": "Unterkunft für Kitesurfer",
+    "kiteSub": "2 km vom Flag Beach",
+    "pool": "Villen mit privatem Pool",
+    "poolSub": "Jacuzzi & privater Außenbereich"
   },
   "villa": {
     "perNight": "/Nacht",
