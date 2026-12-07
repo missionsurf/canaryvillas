@@ -1,29 +1,30 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
-import { verifyPassword } from "@/lib/auth";
+import { verifyPassword, createAdminToken, ADMIN_COOKIE, ADMIN_SESSION_SECONDS } from "@/lib/auth";
 import { cookies } from "next/headers";
 
 export async function POST(req: NextRequest) {
   const { email, password } = await req.json();
+  if (typeof email !== "string" || typeof password !== "string") {
+    return NextResponse.json({ error: "Invalid credentials" }, { status: 401 });
+  }
 
   const admin = await prisma.admin.findUnique({ where: { email } });
-  console.log("[login] email:", email, "admin found:", !!admin);
   if (!admin) {
     return NextResponse.json({ error: "Invalid credentials" }, { status: 401 });
   }
 
   const valid = await verifyPassword(password, admin.password);
-  console.log("[login] password valid:", valid);
   if (!valid) {
     return NextResponse.json({ error: "Invalid credentials" }, { status: 401 });
   }
 
   const cookieStore = await cookies();
-  cookieStore.set("admin_token", admin.email, {
+  cookieStore.set(ADMIN_COOKIE, createAdminToken(admin), {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
     sameSite: "lax",
-    maxAge: 60 * 60 * 24 * 7, // 7 days
+    maxAge: ADMIN_SESSION_SECONDS,
     path: "/",
   });
 
@@ -32,6 +33,6 @@ export async function POST(req: NextRequest) {
 
 export async function DELETE() {
   const cookieStore = await cookies();
-  cookieStore.delete("admin_token");
+  cookieStore.delete(ADMIN_COOKIE);
   return NextResponse.json({ success: true });
 }
