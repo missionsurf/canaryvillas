@@ -2,13 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
-import { Save, ArrowLeft, ExternalLink } from "lucide-react";
+import { Save, ArrowLeft, ExternalLink, ChevronLeft, ChevronRight, X, Upload } from "lucide-react";
 import Link from "next/link";
 
 interface Villa {
   id: string; name: string; slug: string; description: string; shortDesc: string;
   location: string; bedrooms: number; bathrooms: number; beds: string | null;
-  maxGuests: number; amenities: string; beds24PropId: string | null;
+  maxGuests: number; amenities: string; beds24PropId: string | null; images: string;
 }
 
 export default function EditVillaPage() {
@@ -18,6 +18,8 @@ export default function EditVillaPage() {
   const [form, setForm] = useState({ name: "", description: "", shortDesc: "", location: "", bedrooms: "", bathrooms: "", beds: "", maxGuests: "", amenities: "", beds24PropId: "" });
   const [saving, setSaving] = useState(false);
   const [msg, setMsg] = useState("");
+  const [images, setImages] = useState<string[]>([]);
+  const [uploading, setUploading] = useState("");
 
   useEffect(() => {
     fetch(`/api/admin/villas/${id}`).then(r => r.json()).then((v: Villa) => {
@@ -35,6 +37,7 @@ export default function EditVillaPage() {
         amenities,
         beds24PropId: v.beds24PropId ?? "",
       });
+      try { const imgs = JSON.parse(v.images); setImages(Array.isArray(imgs) ? imgs : []); } catch { setImages([]); }
     });
   }, [id]);
 
@@ -53,6 +56,7 @@ export default function EditVillaPage() {
         maxGuests: Number(form.maxGuests),
         amenities: JSON.stringify(amenitiesArr),
         beds24PropId: form.beds24PropId.trim() || null,
+        images,
       }),
     });
     if (res.ok) {
@@ -62,6 +66,36 @@ export default function EditVillaPage() {
       setMsg("Failed to save");
     }
     setSaving(false);
+  }
+
+  function moveImage(i: number, dir: -1 | 1) {
+    setImages(prev => {
+      const j = i + dir;
+      if (j < 0 || j >= prev.length) return prev;
+      const next = [...prev];
+      [next[i], next[j]] = [next[j], next[i]];
+      return next;
+    });
+  }
+
+  async function handleUpload(files: FileList | null) {
+    if (!files || !villa) return;
+    const added: string[] = [];
+    let n = 0;
+    for (const file of Array.from(files)) {
+      n++;
+      setUploading(`Uploading ${n} of ${files.length}…`);
+      const safe = file.name.toLowerCase().replace(/[^a-z0-9.]+/g, "-");
+      const fd = new FormData();
+      fd.append("file", file);
+      fd.append("filename", `villas/${villa.slug}/${Date.now()}-${safe}`);
+      const res = await fetch("/api/upload-blob", { method: "POST", body: fd });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.url) added.push(data.url);
+      else { setUploading(`Upload failed for ${file.name}: ${data.error ?? res.status}`); return; }
+    }
+    setImages(prev => [...prev, ...added]);
+    setUploading(`${added.length} photo${added.length === 1 ? "" : "s"} added. Click Save Changes to publish.`);
   }
 
   if (!villa) return <div className="min-h-screen bg-gray-50 flex items-center justify-center"><p className="text-gray-400">Loading…</p></div>;
@@ -122,6 +156,35 @@ export default function EditVillaPage() {
             <div>
               <label className="text-xs font-semibold text-gray-500 uppercase tracking-wide">Full Description</label>
               <textarea value={form.description} onChange={e => setForm(f => ({ ...f, description: e.target.value }))} rows={8} className="mt-1 w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+          </div>
+
+          {/* Photos */}
+          <div className="bg-white rounded-2xl border border-gray-200 p-6 space-y-4">
+            <div>
+              <h2 className="font-bold text-gray-900">Photos ({images.length})</h2>
+              <p className="text-xs text-gray-400 mt-1">The first photo is the main one. Google wants at least 8. Use JPG or PNG (iPhone HEIC photos won&apos;t display in most browsers). Click Save Changes after editing.</p>
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              {images.map((url, i) => (
+                <div key={url + i} className="relative group rounded-lg overflow-hidden border border-gray-200 bg-gray-50">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={url} alt={`Photo ${i + 1}`} className="w-full h-28 object-cover" />
+                  <span className="absolute top-1 left-1 bg-black/60 text-white text-xs px-1.5 rounded">{i === 0 ? "Main" : i + 1}</span>
+                  <button type="button" onClick={() => setImages(prev => prev.filter((_, k) => k !== i))} title="Remove" className="absolute top-1 right-1 bg-white/90 hover:bg-red-100 text-red-600 rounded p-0.5"><X className="w-4 h-4" /></button>
+                  <div className="absolute bottom-1 inset-x-1 flex justify-between">
+                    <button type="button" onClick={() => moveImage(i, -1)} disabled={i === 0} title="Move earlier" className="bg-white/90 rounded p-0.5 disabled:opacity-30"><ChevronLeft className="w-4 h-4" /></button>
+                    <button type="button" onClick={() => moveImage(i, 1)} disabled={i === images.length - 1} title="Move later" className="bg-white/90 rounded p-0.5 disabled:opacity-30"><ChevronRight className="w-4 h-4" /></button>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div className="flex items-center gap-3 flex-wrap">
+              <label className="inline-flex items-center gap-2 cursor-pointer bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold px-4 py-2 rounded-lg text-sm">
+                <Upload className="w-4 h-4" /> Add photos
+                <input type="file" accept="image/jpeg,image/png,image/webp" multiple className="hidden" onChange={e => { handleUpload(e.target.files); e.target.value = ""; }} />
+              </label>
+              {uploading && <span className="text-sm text-gray-500">{uploading}</span>}
             </div>
           </div>
 

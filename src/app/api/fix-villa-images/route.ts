@@ -1,10 +1,12 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { getAdminSession } from "@/lib/auth";
 
 const BLOB = "https://pnkxfbsjd3gpupqs.public.blob.vercel-storage.com";
 const WP = "https://canaryvillas.com/wp-content/uploads";
 
 export async function GET() {
+  if (!(await getAdminSession())) return NextResponse.json({ error: "Unauthorised" }, { status: 401 });
   const villas = await prisma.villa.findMany({ select: { id: true, name: true, images: true } });
   const results = [];
 

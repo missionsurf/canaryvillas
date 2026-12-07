@@ -24,6 +24,13 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
   for (const key of allowed) {
     if (key in body) data[key] = body[key];
   }
+  if ("images" in body) {
+    const imgs = body.images;
+    if (!Array.isArray(imgs) || !imgs.every((u: unknown) => typeof u === "string" && /^https:\/\//.test(u))) {
+      return NextResponse.json({ error: "images must be a list of https URLs" }, { status: 400 });
+    }
+    data.images = JSON.stringify(imgs);
+  }
 
   try {
     const villa = await prisma.villa.update({ where: { id }, data });

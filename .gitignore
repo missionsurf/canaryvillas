@@ -48,3 +48,4 @@ next-env.d.ts
 *.db-wal
 image-backup/
 .env*.local
+/bungalow-photos/
