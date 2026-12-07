@@ -1081,5 +1081,48 @@ const de: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Brauche ich für Remote Work in Spanien ein Visum oder Steuerberatung?", a: "Das hängt von Staatsangehörigkeit, Arbeitgeber und Aufenthaltsdauer ab. Die Regeln ändern sich, prüfen Sie sie bei offiziellen Stellen oder einer Fachberatung, bevor Sie länger im Ausland arbeiten." },
     ],
   },
+  "el-cotillo-day-trip-from-corralejo": {
+    title: "El Cotillo ab Corralejo: Ratgeber für Fuerteventuras Westküste",
+    metaTitle: "El Cotillo ab Corralejo: Tagesausflug an die Westküste",
+    metaDescription: "Urlaub in Corralejo? So besuchen Sie El Cotillo: Lagunen, Strände, der alte Wachturm, Sonnenuntergänge, Surfen, Essen und praktische Tipps für den Tag.",
+    excerpt: "Nur eine kurze Fahrt von Corralejo entfernt bietet das Fischerdorf El Cotillo geschützte Lagunen, Sonnenuntergänge am Atlantik und mehr Ruhe. So planen Sie Ihren Besuch.",
+    content: `<h2>Warum El Cotillo besuchen?</h2>
+<p>Die meisten Besucher des Nordens von Fuerteventura wohnen in <strong>Corralejo</strong> – mit gutem Grund: Dünen, Hafen, Restaurants und die Fähre nach Lobos liegen vor der Tür. Doch die Westküste der Insel hat einen ganz anderen Charakter, und am besten lernen Sie ihn in <strong>El Cotillo</strong> kennen, einem kleinen Fischerdorf, in dem es noch gemächlich zugeht.</p>
+<p>Während Corralejo zum ruhigen Kanal Richtung Lanzarote blickt, schaut El Cotillo direkt auf den offenen Atlantik. Erwarten Sie weiten Himmel, frischen Wind, kräftige Brandung an den Felsen und einige der schönsten Abende der Insel. Ein perfekter Halbtages- oder Tagesausflug von Ihrer Villa aus.</p>
+<p>Das Dorf selbst ist so klein, dass Sie es in ein bis zwei Stunden zu Fuß erkunden können: ein paar Gassen, ein aktiver Hafen, einige Cafés und Läden und eine Uferpromenade, auf der abends die Einheimischen flanieren. Der Reiz liegt darin, dass es wenig zu tun gibt – nehmen Sie sich Zeit, schauen Sie den Wellen zu und genießen Sie den Tapetenwechsel.</p>
+
+<h2>Anreise von Corralejo</h2>
+<p>El Cotillo liegt etwa 25 km von Corralejo entfernt und ist daher bequem quer durch den Norden der Insel zu erreichen. Am einfachsten fahren Sie selbst, so können Sie unterwegs auch in den Dörfern anhalten. Ohne Mietwagen ist ein Taxi möglich, und das öffentliche Busnetz verbindet beide Orte, abends und sonntags fahren die Busse aber seltener. Prüfen Sie den aktuellen Fahrplan, bevor Sie sich darauf verlassen.</p>
+<p>Wenn Sie noch überlegen, wie Sie auf der Insel unterwegs sein möchten, finden Sie in unserem Ratgeber zu <a href="/blog/day-trips-from-corralejo">Tagesausflügen ab Corralejo</a> Optionen und weitere lohnende Ziele.</p>
+<p>Fahren Sie mit vollem Tank oder geladenem Handy los, denn an der Westküste gibt es weniger Service als im belebten Norden. An sonnigen Wochenenden füllen sich die Parkplätze nahe Hafen und Stränden, deshalb ist eine frühe Ankunft von Vorteil.</p>
+
+<h2>Lagunen und Strände</h2>
+<p>Bekannt ist das Dorf für seine Strände und natürlichen Lagunen. Entlang der Küste schützt Lavagestein flache Becken, in die der Atlantik sanft hineinfließt – klares, ruhiges Wasser, das bei Familien beliebt ist. Die Becken verändern sich mit den Gezeiten. Schauen Sie sich das Meer genau an und lassen Sie kleine Kinder nie unbeaufsichtigt.</p>
+<p>In der Nähe des Dorfes gibt es außerdem breite, goldene Sandstrände, darunter eine geschützte Bucht vor dem alten Wachturm. Manche Abschnitte sind exponiert und die Brandung kann stark sein. Achten Sie auf die Flaggen und wählen Sie den Ort passend zu den Bedingungen des Tages. Nehmen Sie Sonnencreme, Wasser und einen Hut mit: Die Ausstattung ist begrenzter als in Corralejo, und Schatten ist selten.</p>
+<p>Wenn Sie vor allem Sand suchen: Unser Überblick über die <a href="/blog/best-beaches-fuerteventura">besten Strände Fuerteventuras</a> stellt die schönsten Abschnitte der Insel vor, und die <a href="/blog/corralejo-dunes-natural-park">Dünen von Corralejo</a> bieten eine ganz andere Landschaft direkt vor der Haustür.</p>
+
+<h2>Der alte Wachturm und der Leuchtturm</h2>
+<p>Das bekannteste Wahrzeichen von El Cotillo ist das <strong>Castillo de El Tostón</strong>, ein kleines rundes Fort aus dem frühen 18. Jahrhundert, das die Küste vor Piratenangriffen schützen sollte. Es steht direkt am Hafen und ist besonders im Licht des späten Nachmittags ein schönes Fotomotiv. Gelegentlich finden dort lokale Ausstellungen statt, die Öffnungsmodalitäten können sich aber ändern – fragen Sie vor Ort nach, wenn Sie hineinmöchten.</p>
+<p>Ein Stück weiter an der Küste liegt der <strong>Faro del Tostón</strong>, ein Leuchtturm-Komplex mit einem kleinen Museum zur traditionellen Fischerei. Öffnungszeiten und Eintritt variieren, informieren Sie sich also vor der Fahrt.</p>
+<p>Fort und Leuchtturm erzählen die Geschichte eines Dorfes, das um Fischerei und Küstenverteidigung entstand. Ein lohnender Halt für alle, die zum Strandtag gern etwas Geschichte mögen – und ein guter Anlass für einen Spaziergang entlang des Küstenwegs.</p>
+
+<h2>Surfen, Sonnenuntergang und Essen</h2>
+<p><strong>Surfen:</strong> Die Westküste zieht Surfer an, rund um El Cotillo gibt es mehrere Schulen. Anfänger buchen am besten Unterricht bei qualifizierten Lehrern und beachten deren Hinweise zu den Bedingungen. Unser <a href="/blog/surfing-fuerteventura">Surf-Ratgeber für Fuerteventura</a> erklärt die wichtigsten Spots nach Könnerstufe.</p>
+<p><strong>Sonnenuntergang:</strong> Das Dorf blickt nach Westen, die Abende sind daher etwas Besonderes. Kommen Sie am späten Nachmittag, spazieren Sie am Ufer entlang und suchen Sie sich einen Platz, um die Sonne im Ozean versinken zu sehen. Nehmen Sie einen Pullover mit, denn es kann windig werden, sobald das Licht schwindet.</p>
+<p><strong>Essen:</strong> El Cotillo ist für Fisch bekannt. Kleine Restaurants am Hafen und im Dorfzentrum servieren den Fang des Tages, gegrillten Fisch, Papas arrugadas mit Mojo-Sauce und andere kanarische Klassiker. Die Öffnungszeiten variieren je nach Saison und Wochentag, bei viel Betrieb empfiehlt sich eine Reservierung.</p>
+<p>Wo auch immer Sie essen: Nehmen Sie sich Zeit. In El Cotillo geht es langsamer zu als in Corralejo, und ein langes Mittagessen mit anschließendem Nachmittag am Strand gehört zum Reiz. Weitere Ideen in der Nähe Ihrer Villa finden Sie in unserem <a href="/blog/restaurants-corralejo-fuerteventura">Restaurantführer für Corralejo</a>.</p>
+
+<h2>Ihren Tag planen</h2>
+<ul><li><strong>Fahren Sie morgens oder am späten Nachmittag.</strong> So meiden Sie die Mittagshitze und die vollsten Stunden und enden mit einem Sonnenuntergang.</li><li><strong>Prüfen Sie das Meer.</strong> Die Bedingungen an der Westküste ändern sich schnell – wählen Sie einen passenden Ort.</li><li><strong>Packen Sie für den Wind.</strong> Schichten, Sonnenschutz, Wasser und ein Handtuch.</li><li><strong>Verbinden Sie den Ausflug mit anderen Stopps.</strong> Auf dem Rückweg lassen sich Dörfer und Aussichtspunkte im Landesinneren einplanen.</li><li><strong>Haben Sie Bargeld und Karte dabei.</strong> Kleinere Lokale haben mitunter Vorlieben.</li></ul>
+<p>Mit einer Villa als Basis können Sie spontan nach El Cotillo aufbrechen und anschließend an Ihrem eigenen Pool oder auf der Terrasse entspannen. Entdecken Sie <a href="/villas/corralejo-villas-with-private-pool">unsere Villen in Corralejo mit privatem Pool</a> oder die gesamte Auswahl unter <a href="/villas">unsere Villen</a>. Bei der Auswahl helfen wir gern – <a href="/contact">nehmen Sie Kontakt auf</a>.</p>
+<p>Bereit, beide Küsten zu erkunden? <a href="/villas">Villen ansehen und direkt buchen →</a></p>`,
+    faqs: [
+      { q: "Wie weit ist El Cotillo von Corralejo entfernt?", a: "Es sind etwa 25 km auf der Straße, eine kurze Fahrt quer durch den Norden der Insel. Mit Mietwagen oder Taxi geht es am einfachsten. Es gibt auch eine öffentliche Busverbindung, die abends und sonntags aber seltener fährt." },
+      { q: "Ist El Cotillo für Kinder geeignet?", a: "Ja. Die geschützten Lagunen und ruhigeren Buchten sind bei Familien beliebt. Die Bedingungen ändern sich jedoch mit Gezeiten und Dünung. Prüfen Sie das Meer immer vorab und behalten Sie Kinder genau im Blick." },
+      { q: "Kann man in El Cotillo das ganze Jahr über baden?", a: "Der Atlantik ist hier kühler, und an der Westküste kann es höhere Wellen geben als in Corralejo. Im Winter ist Baden etwas für Hartgesottene, an warmen Tagen sind die Lagunen aber angenehm. Prüfen Sie die Bedingungen vor Ort." },
+      { q: "Eignet sich El Cotillo für Sonnenuntergänge?", a: "Die nach Westen ausgerichtete Küste gehört zu den besten Orten der Insel, um die Sonne im Atlantik versinken zu sehen. Viele Besucher planen ihren Ausflug deshalb für den späten Nachmittag." },
+      { q: "Sollte ich in El Cotillo oder in Corralejo wohnen?", a: "Das hängt vom gewünschten Urlaub ab. Corralejo bietet mehr Restaurants, Geschäfte und Wassersportschulen in Gehweite, El Cotillo ist ruhiger. Viele Gäste wohnen in Corralejo und besuchen El Cotillo als Tagesausflug." },
+    ],
+  },
 };
 export default de;

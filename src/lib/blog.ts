@@ -1545,6 +1545,58 @@ export const blogPosts: BlogPost[] = [
 <p>Ready to escape the cold? <a href="/villas">View our villas and book direct →</a></p>
     `,
   },
+  {
+    slug: "el-cotillo-day-trip-from-corralejo",
+    title: "El Cotillo from Corralejo: A Local's Guide to Fuerteventura's West Coast",
+    metaTitle: "El Cotillo from Corralejo: West Coast Day Trip Guide",
+    metaDescription: "Staying in Corralejo? Here is how to visit El Cotillo: lagoons, beaches, the old watchtower, sunsets, surf and where to eat, plus practical tips for the day.",
+    excerpt: "Just a short drive from Corralejo, the fishing village of El Cotillo offers sheltered lagoons, Atlantic sunsets and a slower pace. Here is how to plan your visit.",
+    date: "2026-12-07",
+    category: "Destinations",
+    heroImage: "https://pnkxfbsjd3gpupqs.public.blob.vercel-storage.com/trees1.jpeg",
+    heroAlt: "Tree-lined coastal landscape in Fuerteventura, close to the west coast village of El Cotillo",
+    readTime: 6,
+    tags: ["El Cotillo", "day trips", "west coast", "Fuerteventura beaches", "Corralejo", "sunset"],
+    faqs: [
+      { q: "How far is El Cotillo from Corralejo?", a: "It is roughly 25 km by road, a short drive across the north of the island. A hire car or taxi is the easiest way to go, and there is also a public bus service between the two, although it is less frequent in the evenings and on Sundays." },
+      { q: "Is El Cotillo good for children?", a: "Yes. The sheltered lagoons and calmer bays are popular with families, but conditions change with the tide and swell, so always check the sea before letting children swim and keep a close eye on them." },
+      { q: "Can I swim at El Cotillo all year?", a: "The Atlantic here is cooler than the sea around many holiday islands, and the west coast can see bigger waves than Corralejo. Winter swimming is for the hardy, but the lagoons are pleasant on warm days. Check conditions on the day." },
+      { q: "Is El Cotillo good for sunsets?", a: "Its west-facing coast is one of the best places on the island to watch the sun go down over the Atlantic, which is why many visitors time their trip for late afternoon." },
+      { q: "Should I stay in El Cotillo or Corralejo?", a: "It depends on the holiday you want. Corralejo has more restaurants, shops and watersports schools within walking distance, while El Cotillo is quieter. Many guests base themselves in Corralejo and visit El Cotillo as a day trip." },
+    ],
+    content: `
+<h2>Why Visit El Cotillo?</h2>
+<p>Most visitors to northern Fuerteventura base themselves in <strong>Corralejo</strong>, and for good reason: it has the dunes, the harbour, the restaurants and the ferry to Lobos. But the island's west coast has a very different character, and the best place to taste it is <strong>El Cotillo</strong>, a small fishing village that still feels unhurried.</p>
+<p>Where Corralejo faces the calm channel towards Lanzarote, El Cotillo looks straight out at the open Atlantic. Expect bigger skies, a fresher breeze, dramatic surf on the rocks and some of the island's finest evenings. It makes a perfect half-day or full-day excursion from your villa.</p>
+<p>The village itself is small enough to explore on foot in an hour or two: a handful of streets, a working harbour, a few cafés and shops, and a seafront promenade where locals stroll in the evening. The charm lies in how little there is to do, so give yourself time to sit, watch the waves and simply enjoy the change of scenery.</p>
+
+<h2>Getting There from Corralejo</h2>
+<p>El Cotillo lies roughly 25 km from Corralejo, so it is an easy trip across the north of the island. The simplest option is to drive, which also lets you stop in the villages along the way. If you would rather not hire a car, a taxi is possible and the island's public bus network links the two, though services thin out in the evenings and on Sundays, so check the latest timetable before you rely on it.</p>
+<p>If you are still working out how to get around the island, our guide to <a href="/blog/day-trips-from-corralejo">day trips from Corralejo</a> sets out the options and other places worth adding to your itinerary.</p>
+<p>Whichever way you travel, set off with a full tank or a charged phone, as the west coast has fewer services than the busy north. Parking near the harbour and beaches can fill up on sunny weekends, so arriving earlier in the day makes life easier.</p>
+
+<h2>Lagoons and Beaches</h2>
+<p>The village is best known for its beaches and its natural lagoons. Along the coast, lava rock shelters shallow pools where the Atlantic washes in gently, creating clear, calm water that is popular with families and paddlers. These pools change with the tide, so look at the sea before you settle in, and never assume it is safe for small children without supervision.</p>
+<p>Close to the village there are broad, golden-sand beaches too, including a sheltered bay in front of the old watchtower. Some stretches are exposed and the surf can be strong, so look for the flags and choose the spot that suits the day's conditions. Bring sun cream, water and a hat: facilities are more limited than in Corralejo and shade is scarce.</p>
+<p>If it is the sand you are after, our overview of the <a href="/blog/best-beaches-fuerteventura">best beaches in Fuerteventura</a> covers the island's top stretches, and the <a href="/blog/corralejo-dunes-natural-park">Corralejo dunes</a> offer a very different landscape closer to home.</p>
+
+<h2>The Old Watchtower and the Lighthouse</h2>
+<p>El Cotillo's most recognisable landmark is the <strong>Castillo de El Tostón</strong>, a small round fort built in the early 18th century to guard the coast against pirate raids. It sits right by the harbour and is a lovely backdrop for photographs, especially in the late-afternoon light. It sometimes hosts local exhibitions, but opening arrangements can change, so check locally if you want to go inside.</p>
+<p>A short way along the coast you will find the <strong>Faro del Tostón</strong>, a lighthouse complex that also houses a small museum about traditional fishing. Opening hours and entry arrangements vary, so check before you set out.</p>
+<p>Together, the fort and lighthouse tell the story of a village that grew up around fishing and defence. They are a rewarding stop for anyone who likes a little history with their beach day, and a good excuse to stretch your legs along the coast path.</p>
+
+<h2>Surf, Sunsets and Where to Eat</h2>
+<p><strong>Surf:</strong> the west coast attracts surfers, and several schools operate around El Cotillo. If you are a beginner, book lessons with a qualified instructor and listen to their advice about conditions. Our <a href="/blog/surfing-fuerteventura">guide to surfing in Fuerteventura</a> explains the main spots by ability level.</p>
+<p><strong>Sunset:</strong> the village faces west, so evenings here are special. Aim to arrive in the late afternoon, take a walk along the shore and find a spot to watch the sun sink into the ocean. Bring a jumper, as it can turn breezy once the light fades.</p>
+<p><strong>Food:</strong> El Cotillo is known for its fish. Small restaurants near the harbour and village centre serve the catch of the day, grilled fish, papas arrugadas with mojo sauce and other Canarian staples. Opening times can vary by season and day of the week, so it is worth booking if you have a particular place in mind at busy times.</p>
+<p>Wherever you eat, take your time. The pace in El Cotillo is slower than in Corralejo, and a long lunch followed by an afternoon on the sand is part of the appeal. For more ideas closer to your villa, see our <a href="/blog/restaurants-corralejo-fuerteventura">guide to restaurants in Corralejo</a>.</p>
+
+<h2>Planning Your Day</h2>
+<ul><li><strong>Go in the morning or late afternoon.</strong> You will miss the midday heat and the busiest hours, and finish with a sunset.</li><li><strong>Check the sea.</strong> West coast conditions change quickly, so pick a spot suited to the day.</li><li><strong>Pack for the wind.</strong> Layers, sun protection, water and a towel.</li><li><strong>Combine it with other stops.</strong> The route back can take in inland villages and viewpoints.</li><li><strong>Bring cash and a card.</strong> Smaller places may have preferences, so have both.</li></ul>
+<p>Having a villa as your base means you can slip away to El Cotillo when the mood takes you, then return to your own pool or terrace to unwind. Browse <a href="/villas/corralejo-villas-with-private-pool">our Corralejo villas with a private pool</a> or see the whole collection at <a href="/villas">our villas</a>. If you would like help choosing, <a href="/contact">get in touch</a> and we will be glad to advise.</p>
+<p>Ready to explore both coasts? <a href="/villas">View our villas and book direct →</a></p>
+    `,
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

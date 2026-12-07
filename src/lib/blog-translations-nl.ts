@@ -1036,5 +1036,48 @@ const nl: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Heb ik een visum of belastingadvies nodig om vanuit Spanje te werken?", a: "Dat hangt af van je nationaliteit, werkgever en verblijfsduur. Regels veranderen, dus check officiële bronnen of een adviseur voordat je langere tijd op afstand vanuit het buitenland werkt." },
     ],
   },
+  "el-cotillo-day-trip-from-corralejo": {
+    title: "El Cotillo vanuit Corralejo: gids voor de westkust van Fuerteventura",
+    metaTitle: "El Cotillo vanuit Corralejo: dagtocht naar de westkust",
+    metaDescription: "Verblijf je in Corralejo? Zo bezoek je El Cotillo: lagunes, stranden, de oude wachttoren, zonsondergangen, surfen, eten en praktische tips voor de dag.",
+    excerpt: "Een korte rit van Corralejo ligt het vissersdorp El Cotillo, met beschutte lagunes, zonsondergangen boven de Atlantische Oceaan en een rustiger tempo. Zo plan je je bezoek.",
+    content: `<h2>Waarom El Cotillo bezoeken?</h2>
+<p>De meeste bezoekers van het noorden van Fuerteventura verblijven in <strong>Corralejo</strong>, en terecht: het heeft de duinen, de haven, de restaurants en de veerboot naar Lobos. Maar de westkust van het eiland heeft een heel ander karakter, en dat proef je het best in <strong>El Cotillo</strong>, een klein vissersdorp waar het tempo nog rustig is.</p>
+<p>Waar Corralejo uitkijkt op het kalme kanaal richting Lanzarote, kijkt El Cotillo uit op de open Atlantische Oceaan. Verwacht grote luchten, een frisse bries, indrukwekkende branding op de rotsen en enkele van de mooiste avonden van het eiland. Een perfecte uitstap van een halve of hele dag vanuit je villa.</p>
+<p>Het dorp zelf is klein genoeg om in een uur of twee te voet te verkennen: een paar straten, een werkende haven, een paar cafés en winkels en een boulevard waar de plaatselijke bevolking 's avonds wandelt. De charme zit in hoe weinig er te doen is, dus neem de tijd om te zitten, naar de golven te kijken en te genieten van de verandering van omgeving.</p>
+
+<h2>Vanuit Corralejo erheen</h2>
+<p>El Cotillo ligt ongeveer 25 km van Corralejo, dus het is een makkelijke rit door het noorden van het eiland. Zelf rijden is het eenvoudigst, en onderweg kun je stoppen in de dorpjes. Wil je geen auto huren, dan kan een taxi en verbindt het busnetwerk van het eiland beide plaatsen, al rijden de bussen 's avonds en op zondag minder vaak. Controleer de actuele dienstregeling voordat je erop rekent.</p>
+<p>Weet je nog niet hoe je het eiland rondkomt? In onze gids over <a href="/blog/day-trips-from-corralejo">dagtochten vanuit Corralejo</a> vind je de opties en andere plekken voor je route.</p>
+<p>Hoe je ook reist, vertrek met een volle tank of een opgeladen telefoon, want aan de westkust zijn minder voorzieningen dan in het drukke noorden. Parkeerplaatsen bij de haven en stranden kunnen op zonnige weekenden vol raken, dus vroeg aankomen helpt.</p>
+
+<h2>Lagunes en stranden</h2>
+<p>Het dorp staat bekend om zijn stranden en natuurlijke lagunes. Langs de kust beschermt vulkanisch gesteente ondiepe poelen waar de Atlantische Oceaan zachtjes binnenstroomt, met helder, kalm water dat populair is bij gezinnen. Deze poelen veranderen met het tij: bekijk de zee voordat je je installeert en laat jonge kinderen nooit zonder toezicht.</p>
+<p>Dicht bij het dorp liggen ook brede, gouden zandstranden, waaronder een beschutte baai voor de oude wachttoren. Sommige stukken liggen open en de branding kan sterk zijn, dus let op de vlaggen en kies de plek naar de omstandigheden van die dag. Neem zonnebrand, water en een hoed mee: de voorzieningen zijn beperkter dan in Corralejo en schaduw is schaars.</p>
+<p>Zoek je vooral zand? Ons overzicht van de <a href="/blog/best-beaches-fuerteventura">mooiste stranden van Fuerteventura</a> behandelt de beste stukken van het eiland, en de <a href="/blog/corralejo-dunes-natural-park">duinen van Corralejo</a> bieden een heel ander landschap dichter bij huis.</p>
+
+<h2>De oude wachttoren en de vuurtoren</h2>
+<p>Het bekendste monument van El Cotillo is het <strong>Castillo de El Tostón</strong>, een klein rond fort uit het begin van de 18e eeuw, gebouwd om de kust te beschermen tegen piratenaanvallen. Het staat vlak bij de haven en is een mooie achtergrond voor foto's, vooral in het licht van de late middag. Soms zijn er lokale tentoonstellingen, maar de toegang kan wijzigen, dus informeer ter plekke als je naar binnen wilt.</p>
+<p>Iets verderop langs de kust ligt de <strong>Faro del Tostón</strong>, een vuurtorencomplex met ook een klein museum over traditionele visserij. Openingstijden en toegang verschillen, dus informeer vooraf.</p>
+<p>Samen vertellen fort en vuurtoren het verhaal van een dorp dat groeide rond visserij en kustverdediging. Een leuke stop voor wie van een beetje geschiedenis bij de strandtijd houdt, en een goede reden om de benen te strekken langs het kustpad.</p>
+
+<h2>Surfen, zonsondergang en eten</h2>
+<p><strong>Surfen:</strong> de westkust trekt surfers en rond El Cotillo zijn meerdere scholen actief. Ben je beginner, boek dan lessen bij een gekwalificeerde instructeur en luister naar zijn of haar advies over de omstandigheden. Onze <a href="/blog/surfing-fuerteventura">gids over surfen op Fuerteventura</a> legt de belangrijkste spots uit per niveau.</p>
+<p><strong>Zonsondergang:</strong> het dorp kijkt naar het westen, dus de avonden zijn bijzonder. Kom aan het eind van de middag, wandel langs de kust en zoek een plek om de zon in de oceaan te zien zakken. Neem een trui mee, want het kan winderig worden zodra het licht verdwijnt.</p>
+<p><strong>Eten:</strong> El Cotillo staat bekend om zijn vis. Kleine restaurants bij de haven en in het dorpscentrum serveren de vangst van de dag, gegrilde vis, papas arrugadas met mojosaus en andere Canarische klassiekers. Openingstijden verschillen per seizoen en weekdag, dus reserveer op drukke momenten.</p>
+<p>Waar je ook eet, neem de tijd. Het tempo in El Cotillo ligt lager dan in Corralejo, en een lange lunch gevolgd door een middag op het zand hoort bij de charme. Voor meer ideeën dichter bij je villa lees je onze <a href="/blog/restaurants-corralejo-fuerteventura">restaurantgids voor Corralejo</a>.</p>
+
+<h2>Je dag plannen</h2>
+<ul><li><strong>Ga 's ochtends of aan het eind van de middag.</strong> Zo mijd je de middaghitte en de drukste uren en eindig je met een zonsondergang.</li><li><strong>Check de zee.</strong> De omstandigheden aan de westkust veranderen snel, kies een plek die past bij de dag.</li><li><strong>Pak in voor de wind.</strong> Laagjes, zonbescherming, water en een handdoek.</li><li><strong>Combineer met andere stops.</strong> Op de terugweg passeer je dorpjes in het binnenland en uitkijkpunten.</li><li><strong>Neem contant geld en een pinpas mee.</strong> Kleinere zaken hebben soms een voorkeur.</li></ul>
+<p>Met een villa als uitvalsbasis ga je naar El Cotillo wanneer je zin hebt en ontspan je daarna bij je eigen zwembad of op het terras. Bekijk <a href="/villas/corralejo-villas-with-private-pool">onze villa's in Corralejo met privézwembad</a> of de hele collectie op <a href="/villas">onze villa's</a>. Hulp nodig bij het kiezen? <a href="/contact">Neem contact op</a>, we helpen je graag.</p>
+<p>Klaar om beide kusten te verkennen? <a href="/villas">Bekijk onze villa's en boek direct →</a></p>`,
+    faqs: [
+      { q: "Hoe ver is El Cotillo van Corralejo?", a: "Ongeveer 25 km over de weg, een korte rit door het noorden van het eiland. Met een huurauto of taxi gaat het het makkelijkst. Er rijdt ook een openbare bus tussen beide plaatsen, maar 's avonds en op zondag minder vaak." },
+      { q: "Is El Cotillo geschikt voor kinderen?", a: "Ja. De beschutte lagunes en rustigere baaien zijn populair bij gezinnen, maar de omstandigheden veranderen met het tij en de deining. Check altijd eerst de zee en houd kinderen goed in de gaten." },
+      { q: "Kun je het hele jaar zwemmen bij El Cotillo?", a: "De Atlantische Oceaan is hier koeler en aan de westkust kunnen de golven hoger zijn dan bij Corralejo. In de winter is zwemmen voor de hardgesoden, maar op warme dagen zijn de lagunes aangenaam. Controleer de omstandigheden ter plekke." },
+      { q: "Is El Cotillo mooi voor zonsondergangen?", a: "De westelijk gerichte kust is een van de beste plekken op het eiland om de zon in de Atlantische Oceaan te zien zakken. Daarom plannen veel bezoekers hun uitstap aan het eind van de middag." },
+      { q: "Kan ik beter in El Cotillo of in Corralejo verblijven?", a: "Dat hangt af van je vakantie. Corralejo heeft meer restaurants, winkels en watersportscholen op loopafstand, El Cotillo is rustiger. Veel gasten verblijven in Corralejo en bezoeken El Cotillo als dagtocht." },
+    ],
+  },
 };
 export default nl;
