@@ -1079,5 +1079,56 @@ const nl: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Kan ik beter in El Cotillo of in Corralejo verblijven?", a: "Dat hangt af van je vakantie. Corralejo heeft meer restaurants, winkels en watersportscholen op loopafstand, El Cotillo is rustiger. Veel gasten verblijven in Corralejo en bezoeken El Cotillo als dagtocht." },
     ],
   },
+  "christmas-new-year-corralejo-fuerteventura": {
+    title: "Kerst en Nieuwjaar in Corralejo: een feestelijke villavakantie in de zon",
+    metaTitle: "Kerst & Nieuwjaar in Corralejo: feestelijke gids",
+    metaDescription: "Kerst of Nieuwjaar in Corralejo? Weer, Driekoningenoptocht, feestelijk eten, tips voor gezinnen en waarom een villa de ideale uitvalsbasis is.",
+    excerpt: "Ruil kou en donkere dagen in voor milde zon, een levendig havenplaatsje en de Spaanse feestkalender, die doorloopt tot Driekoningen op 5 januari.",
+    content: `<h2>Waarom kerst vieren in Corralejo?</h2>
+<p>Als de gedachte aan een grijze decembermaand je zin geeft om een vlucht te boeken, is <strong>Corralejo</strong> een prima plek om te vieren. Het dorp blijft in de feestdagen levendig en gastvrij, de stranden nodigen uit tot wandelen en het weer is heel anders dan in Noord-Europa. Je kunt uitgebreid kerstlunchen op een terras en toch nog een strandwandeling maken voor het donker wordt.</p>
+<p>Het past bij elk type gezelschap. Gezinnen waarderen de ruimte en het rustige tempo, stellen de stillere stranden, en grote families kunnen onder één dak samenzijn in plaats van zich in een hotel te persen. Veel gasten vinden dat een villa de feestdagen extra bijzonder maakt, met een keuken voor je eigen tradities en plek voor iedereen.</p>
+
+<h2>Hoe is het weer met kerst en Nieuwjaar?</h2>
+<p>December en januari zijn mild naar noordelijke maatstaven. Overdag is het meestal 20 tot 22 °C, de avonden zijn koeler en regen is schaars en licht. De Atlantische Oceaan is ongeveer 19 tot 20 °C, dus zwemmen is voor de durvers, maar het is ruim warm genoeg voor strandwandelingen, lunchen buiten en zonnige middagen op het terras. De wind kan de avonden frisser laten aanvoelen dan de thermometer aangeeft, dus neem laagjes en een licht jasje mee. Onze gids over <a href="/blog/fuerteventura-weather-best-time-to-visit">het weer en de beste reistijd voor Fuerteventura</a> geeft een overzicht per maand.</p>
+
+<h2>De feestkalender: van kerstavond tot Driekoningen</h2>
+<p>In Spanje duurt het feestseizoen langer dan veel bezoekers verwachten. Kerstavond (<em>Nochebuena</em>) is de grote familiemaaltijd, 25 december is een feestdag en <em>Nochevieja</em>, oudejaarsavond, wordt tot laat in de nacht gevierd. Daarna gaat het feest door tot <strong>5 en 6 januari</strong>, wanneer Spanje Driekoningen (<em>Reyes Magos</em>) viert. Voor veel Spaanse kinderen is dat de dag van de cadeaus.</p>
+<p>Corralejo houdt traditioneel een <strong>Driekoningenoptocht op de avond van 5 januari</strong>. De afgelopen jaren zou die in de vroege avond zijn begonnen en door het dorp richting het oude centrum zijn getrokken, met muziek, praalwagens, snoep voor het publiek en de koningen die de kinderen op het plein begroeten. Exacte tijden en routes veranderen elk jaar, dus check de laatste aankondiging van de gemeente La Oliva of vraag ter plekke. Verwacht drukte, een gezellige familiesfeer en veel plezier; kom met kinderen op tijd voor een goed plekje.</p>
+<p>Ook kerstverlichting en kerststallen versieren de plaatsen op het eiland. Het programma voor eerste kerstdag, oudejaarsavond en andere evenementen wordt meestal vlak voor de data gepubliceerd, daarom blijft deze gids algemeen. Bekijk de lokale agenda wat dichter bij je vertrek.</p>
+
+<h2>Uit eten en zelf koken</h2>
+<p>Veel restaurants in Corralejo zijn open in de feestdagen, maar sommige sluiten op 24, 25 of 31 december of bieden een vast menu, dus reserveer voor de dagen die voor jou belangrijk zijn. Je vindt Canarische gerechten, verse vis en internationale opties. Op 6 januari is het dorp vaak rustig en zijn sommige zaken dicht vanwege de feestdag, dus plan je lunch vooruit.</p>
+<p>Kook je liever zelf, dan is boodschappen doen eenvoudig: supermarkten, bakkers en viswinkels zitten in het dorp, maar op feestdagen zijn de openingstijden korter, dus haal de dag ervoor je voorraad in. Onze <a href="/blog/restaurants-corralejo-fuerteventura">gids voor restaurants in Corralejo</a> is een goed startpunt als je een bijzondere tafel zoekt.</p>
+
+<h2>Wat te doen tussen de feestelijkheden</h2>
+<ul>
+  <li><strong>Wandel door de duinen.</strong> Het <a href="/blog/corralejo-dunes-natural-park">natuurpark Duinen van Corralejo</a> is prachtig in het zachte winterlicht en een mooie manier om een lange lunch te verwerken.</li>
+  <li><strong>Met de boot naar Lobos.</strong> Het eilandje is een fijne halve dagtrip met een eenvoudig wandelpad. Check de veerbootdienstregeling, want die kan op feestdagen afwijken.</li>
+  <li><strong>Kijk naar de watersport.</strong> Winterwind en deining zorgen voor veel actie bij kitesurfers en surfers, ook leuk om naar te kijken als je niet meedoet.</li>
+  <li><strong>Rij naar El Cotillo.</strong> De westkust is ideaal voor een wandeling laat in de middag en voor de zonsondergang.</li>
+  <li><strong>Struin over de markten.</strong> Marktdagen en openingstijden verschillen; vraag ter plekke wat er tijdens je verblijf is.</li>
+</ul>
+
+<h2>Praktische tips voor een feestelijk verblijf</h2>
+<ul>
+  <li><strong>Boek vroeg.</strong> Kerst en Nieuwjaar horen bij de drukste winterweken en de populairste accommodaties zijn het eerst vol.</li>
+  <li><strong>Plan je reis.</strong> Vluchten en transfers kunnen rond de feestdagen druk zijn; onze gids over <a href="/blog/getting-to-corralejo-airport-transfer-ferry">naar Corralejo reizen</a> beschrijft de opties.</li>
+  <li><strong>Neem wat versiering mee.</strong> Een kleine lichtsnoer geeft meteen een feestelijke sfeer en neemt bijna geen ruimte in je koffer in.</li>
+  <li><strong>Denk aan feestdagen.</strong> Winkels, apotheken en diensten kunnen op 25 december, 1 januari en 6 januari kortere openingstijden hebben.</li>
+  <li><strong>Pak gevarieerd in.</strong> Strandkleding voor zonnige middagen, warme laagjes voor de avond en comfortabele wandelschoenen.</li>
+</ul>
+
+<h2>Waarom een villa past bij de feestdagen</h2>
+<p>In een villa ben je samen zonder op elkaars lip te zitten. Je kookt het kerstdiner op je eigen tempo, speelt spelletjes tot laat en laat kinderen rondrennen zonder aan de eetzaal van een hotel te hoeven denken. Wil je na de feestdagen blijven, lees dan ons artikel over <a href="/blog/winter-sun-long-stay-corralejo">winterzon en lange verblijven in Corralejo</a> om te zien hoe een langere winterreis eruitziet.</p>
+<p>Bekijk <a href="/villas">onze villa's in Corralejo</a> of de <a href="/villas/corralejo-villas-with-private-pool">villa's met privézwembad</a> als een zonnig terras om te ontspannen je aanspreekt. Voorzieningen en beschikbaarheid verschillen per woning en datum, dus check de pagina van elke villa. Heb je vragen over de feestdata? <a href="/contact">Neem contact op</a>, we helpen je graag.</p>
+<p>Klaar voor een warmere kerst? <a href="/villas">Bekijk onze villa's en boek direct →</a></p>`,
+    faqs: [
+      { q: "Is het in Corralejo warm genoeg met kerst?", a: "Overdag is het meestal 20 tot 22 °C, met koelere, winderige avonden. Het is mild en zonnig genoeg voor strandwandelingen en lunchen buiten, al is de zee fris, rond de 19 tot 20 °C." },
+      { q: "Wanneer is de Driekoningenoptocht in Corralejo?", a: "Traditioneel op de avond van 5 januari. Tijden en routes veranderen elk jaar; check de laatste aankondiging van de gemeente La Oliva of vraag ter plekke." },
+      { q: "Zijn restaurants in Corralejo open met kerst en Nieuwjaar?", a: "Veel wel, maar sommige sluiten of bieden een vast menu op 24, 25 en 31 december en op feestdagen. Reserveer vooraf voor de belangrijke dagen." },
+      { q: "Moet ik vroeg boeken voor kerst in Corralejo?", a: "Ja. Kerst en Nieuwjaar horen bij de drukste winterperiodes en de populairste accommodaties worden het eerst geboekt." },
+      { q: "Zijn winkels open op feestdagen?", a: "Veel winkels en diensten hebben op 25 december, 1 januari en 6 januari kortere openingstijden; doe boodschappen en andere essentials de dag ervoor." },
+    ],
+  },
 };
 export default nl;

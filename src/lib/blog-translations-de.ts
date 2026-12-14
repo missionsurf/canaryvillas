@@ -1124,5 +1124,56 @@ const de: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Sollte ich in El Cotillo oder in Corralejo wohnen?", a: "Das hängt vom gewünschten Urlaub ab. Corralejo bietet mehr Restaurants, Geschäfte und Wassersportschulen in Gehweite, El Cotillo ist ruhiger. Viele Gäste wohnen in Corralejo und besuchen El Cotillo als Tagesausflug." },
     ],
   },
+  "christmas-new-year-corralejo-fuerteventura": {
+    title: "Weihnachten und Silvester in Corralejo: Festlicher Villenurlaub in der Sonne",
+    metaTitle: "Weihnachten & Silvester in Corralejo: Ratgeber",
+    metaDescription: "Weihnachten oder Silvester in Corralejo planen? Wetter, Dreikönigsumzug, festliches Essen, Ideen für Familien und warum eine Villa die ideale Basis ist.",
+    excerpt: "Tauschen Sie Kälte und Dunkelheit gegen milde Sonne, einen lebendigen Hafenort und den spanischen Festkalender, der bis zu den Heiligen Drei Königen am 5. Januar reicht.",
+    content: `<h2>Warum Weihnachten in Corralejo feiern?</h2>
+<p>Wenn Sie beim Gedanken an einen grauen Dezember am liebsten sofort einen Flug buchen würden, ist <strong>Corralejo</strong> ein wunderbarer Ort zum Feiern. Der Ort bleibt auch in der Weihnachtszeit lebendig und einladend, die Strände warten auf Spaziergänge, und das Wetter ist weit entfernt vom Rest Nordeuropas. Sie können ein langes Weihnachtsessen auf der Terrasse genießen und vor Einbruch der Dunkelheit trotzdem noch am Strand spazieren gehen.</p>
+<p>Corralejo passt zu jeder Reisegruppe. Familien schätzen Platz und Ruhe, Paare die stilleren Strände, und große Familien finden unter einem Dach Raum, statt sich in ein Hotel zu quetschen. Viele Gäste erleben die Festtage in einer Villa als etwas ganz Besonderes: mit eigener Küche für die eigenen Traditionen und genug Platz für alle.</p>
+
+<h2>Wie ist das Wetter an Weihnachten und Silvester?</h2>
+<p>Dezember und Januar sind für nordeuropäische Verhältnisse mild. Tagsüber liegen die Temperaturen meist bei 20 bis 22 °C, abends wird es kühler, Regen ist selten und leicht. Der Atlantik hat rund 19 bis 20 °C, Baden ist also etwas für Mutige, doch für Strandspaziergänge, Mittagessen im Freien und sonnige Nachmittage auf der Terrasse ist es angenehm warm. Der Wind lässt die Abende kühler wirken, als das Thermometer anzeigt – packen Sie daher Schichten und eine leichte Jacke ein. Unser Ratgeber zu <a href="/blog/fuerteventura-weather-best-time-to-visit">Wetter und bester Reisezeit auf Fuerteventura</a> bietet eine Monatsübersicht.</p>
+
+<h2>Der Festkalender: von Heiligabend bis zu den Drei Königen</h2>
+<p>In Spanien dauert die Festzeit länger, als viele Besucher erwarten. Heiligabend (<em>Nochebuena</em>) ist das wichtigste Familienessen, der 25. Dezember ist Feiertag, und <em>Nochevieja</em>, der Silvesterabend, wird bis spät in die Nacht gefeiert. Danach geht es weiter bis zum <strong>5. und 6. Januar</strong>, wenn Spanien die Heiligen Drei Könige (<em>Reyes Magos</em>) feiert. Für viele spanische Kinder ist das der Tag der Geschenke.</p>
+<p>In Corralejo findet traditionell am <strong>Abend des 5. Januar ein Dreikönigsumzug</strong> statt. In den vergangenen Jahren begann er am frühen Abend und zog durch den Ort Richtung Altstadt – mit Musik, Wagen, Süßigkeiten für die Zuschauer und den Königen, die die Kinder auf dem Platz begrüßen. Genaue Zeiten und Routen ändern sich von Jahr zu Jahr. Schauen Sie daher in die aktuelle Ankündigung der Gemeinde La Oliva oder fragen Sie vor Ort. Rechnen Sie mit viel Betrieb, einer familienfreundlichen Stimmung und jeder Menge Spaß – mit Kindern kommen Sie am besten früh, um einen guten Platz zu bekommen.</p>
+<p>Weihnachtsbeleuchtung und Krippen schmücken auch die Orte der Insel. Das Programm für den ersten Weihnachtstag, Silvester und weitere Veranstaltungen wird meist kurz vor den Terminen veröffentlicht, deshalb bleibt dieser Ratgeber allgemein. Prüfen Sie kurz vorher die lokalen Veranstaltungshinweise.</p>
+
+<h2>Auswärts essen und selbst kochen</h2>
+<p>Viele Restaurants in Corralejo haben über die Feiertage geöffnet, einige schließen jedoch am 24., 25. oder 31. Dezember oder bieten ein festes Menü an. Reservieren Sie daher für die Tage, die Ihnen wichtig sind. Sie finden kanarische Gerichte, frischen Fisch und internationale Küche. Am 6. Januar ist der Ort oft ruhig, manche Lokale sind wegen des Feiertags geschlossen – planen Sie das Mittagessen also voraus.</p>
+<p>Wer lieber selbst kocht, kann leicht einkaufen: Supermärkte, Bäckereien und Fischhändler gibt es im Ort, an Feiertagen sind die Öffnungszeiten aber kürzer. Decken Sie sich deshalb am Vortag ein. Unser <a href="/blog/restaurants-corralejo-fuerteventura">Restaurantführer für Corralejo</a> ist ein guter Startpunkt, wenn Sie einen besonderen Tisch suchen.</p>
+
+<h2>Ideen zwischen den Festtagen</h2>
+<ul>
+  <li><strong>Dünenspaziergang.</strong> Der <a href="/blog/corralejo-dunes-natural-park">Naturpark Dünen von Corralejo</a> ist im sanften Winterlicht wunderschön – und ein guter Weg, ein langes Essen auszugleichen.</li>
+  <li><strong>Mit dem Boot nach Lobos.</strong> Die kleine Insel ist ein schöner Halbtagesausflug mit einem leichten Wanderweg. Prüfen Sie den Fährplan, denn an Feiertagen können die Zeiten abweichen.</li>
+  <li><strong>Wassersport beobachten.</strong> Winterwind und Dünung sorgen für viel Action bei Kitern und Surfern – auch zum Zuschauen ein Vergnügen.</li>
+  <li><strong>Nach El Cotillo fahren.</strong> Die Westküste lädt am späten Nachmittag zu einem Spaziergang und zum Sonnenuntergang ein.</li>
+  <li><strong>Märkte erkunden.</strong> Markttage und Öffnungszeiten variieren, fragen Sie vor Ort, was während Ihres Aufenthalts stattfindet.</li>
+</ul>
+
+<h2>Praktische Tipps für den festlichen Aufenthalt</h2>
+<ul>
+  <li><strong>Früh buchen.</strong> Weihnachten und Silvester gehören zu den gefragtesten Winterwochen, die beliebtesten Unterkünfte sind zuerst vergeben.</li>
+  <li><strong>Anreise planen.</strong> Flüge und Transfers sind rund um die Feiertage stark nachgefragt; unser Ratgeber zur <a href="/blog/getting-to-corralejo-airport-transfer-ferry">Anreise nach Corralejo</a> zeigt die Möglichkeiten.</li>
+  <li><strong>Etwas Deko mitbringen.</strong> Eine kleine Lichterkette macht das Ferienhaus festlich und braucht kaum Platz im Koffer.</li>
+  <li><strong>Feiertage beachten.</strong> Geschäfte, Apotheken und Dienste haben am 25. Dezember, 1. Januar und 6. Januar eventuell verkürzte Öffnungszeiten.</li>
+  <li><strong>Vielseitig packen.</strong> Strandkleidung für sonnige Nachmittage, warme Schichten für den Abend und bequeme Wanderschuhe.</li>
+</ul>
+
+<h2>Warum eine Villa zur Weihnachtszeit passt</h2>
+<p>In einer Villa sind Sie zusammen, ohne sich auf die Füße zu treten. Sie kochen das Weihnachtsessen in Ihrem eigenen Tempo, spielen abends Spiele, und die Kinder können herumtoben, ohne dass Sie an den Hotelspeisesaal denken müssen. Wenn Sie über die Feiertage hinaus bleiben möchten, zeigt unser Artikel zu <a href="/blog/winter-sun-long-stay-corralejo">Wintersonne und Langzeitaufenthalt in Corralejo</a>, wie eine längere Winterreise aussehen kann.</p>
+<p>Stöbern Sie in <a href="/villas">unseren Villen in Corralejo</a> oder sehen Sie sich die <a href="/villas/corralejo-villas-with-private-pool">Villen mit privatem Pool</a> an, wenn Sie eine sonnige Terrasse zum Entspannen reizt. Ausstattung und Verfügbarkeit hängen von Unterkunft und Datum ab – Details finden Sie auf der jeweiligen Villenseite. Bei Fragen zu den Festtagsterminen <a href="/contact">kontaktieren Sie uns</a>, wir helfen gern.</p>
+<p>Bereit für eine wärmere Weihnachtszeit? <a href="/villas">Villen ansehen und direkt buchen →</a></p>`,
+    faqs: [
+      { q: "Ist es in Corralejo an Weihnachten warm genug?", a: "Tagsüber sind es meist 20 bis 22 °C, abends wird es kühler und windiger. Für Strandspaziergänge und Mittagessen im Freien ist es mild und sonnig genug, das Meer ist mit etwa 19 bis 20 °C allerdings kühl." },
+      { q: "Wann findet der Dreikönigsumzug in Corralejo statt?", a: "Traditionell am Abend des 5. Januar. Beginn und Route ändern sich von Jahr zu Jahr. Prüfen Sie die aktuelle Ankündigung der Gemeinde La Oliva oder fragen Sie vor Ort." },
+      { q: "Haben die Restaurants in Corralejo an Weihnachten und Silvester geöffnet?", a: "Viele ja, einige schließen jedoch oder bieten am 24., 25. und 31. Dezember sowie an Feiertagen feste Menüs an. Reservieren Sie für die wichtigen Tage rechtzeitig." },
+      { q: "Muss ich Weihnachten in Corralejo früh buchen?", a: "Ja. Weihnachten und Silvester gehören zu den gefragtesten Winterzeiten, die beliebtesten Unterkünfte sind zuerst ausgebucht." },
+      { q: "Sind die Geschäfte an Feiertagen geöffnet?", a: "Viele Geschäfte und Dienste haben am 25. Dezember, 1. Januar und 6. Januar verkürzte Öffnungszeiten. Kaufen Sie Lebensmittel und Wichtiges am Vortag ein." },
+    ],
+  },
 };
 export default de;

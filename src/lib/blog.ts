@@ -1597,6 +1597,66 @@ export const blogPosts: BlogPost[] = [
 <p>Ready to explore both coasts? <a href="/villas">View our villas and book direct →</a></p>
     `,
   },
+  {
+    slug: "christmas-new-year-corralejo-fuerteventura",
+    title: "Christmas and New Year in Corralejo: A Festive Villa Holiday in the Sun",
+    metaTitle: "Christmas & New Year in Corralejo: Festive Sun Guide",
+    metaDescription: "Planning Christmas or New Year in Corralejo? Weather, Three Kings parade, festive food, things to do with family and why a villa makes a lovely festive base.",
+    excerpt: "Swap the cold and dark for mild sunshine, a lively harbour town and the Spanish festive calendar, which runs right through to the Three Kings on 5 January.",
+    date: "2026-12-14",
+    category: "Travel Tips",
+    heroImage: "https://pnkxfbsjd3gpupqs.public.blob.vercel-storage.com/header-1.jpg",
+    heroAlt: "Sunny Corralejo coastline in Fuerteventura, a warm setting for a festive winter holiday",
+    readTime: 6,
+    tags: ["Christmas", "New Year", "Three Kings", "Corralejo", "winter sun", "villa holidays"],
+    faqs: [
+      { q: "Is Corralejo warm enough at Christmas?", a: "Daytime temperatures are typically around 20 to 22°C, with cooler, breezier evenings. It is mild and sunny enough for beach walks and lunch outdoors, although the sea is cool, at around 19 to 20°C." },
+      { q: "When is the Three Kings parade in Corralejo?", a: "It traditionally takes place on the evening of 5 January. Start times and routes change from year to year, so check the latest announcement from the La Oliva town hall or ask locally." },
+      { q: "Are restaurants open at Christmas and New Year in Corralejo?", a: "Many are, but some close or offer set menus on 24, 25 and 31 December and on public holidays. Book ahead for the days that matter to you." },
+      { q: "Do I need to book early for Christmas in Corralejo?", a: "Yes. Christmas and New Year are among the busiest winter periods, and the most popular properties are booked first." },
+      { q: "Are shops open on public holidays?", a: "Many shops and services have reduced hours on 25 December, 1 January and 6 January, so stock up on groceries and essentials the day before." },
+    ],
+    content: `
+<h2>Why Spend Christmas in Corralejo?</h2>
+<p>If the thought of a grey December makes you want to book a flight, <strong>Corralejo</strong> is a fine place to celebrate. The town stays lived-in and welcoming through the festive season, the beaches are still there to be walked, and the weather is a world away from most of Northern Europe. You can have a long Christmas lunch on a terrace and still fit in a stroll on the sand before dark.</p>
+<p>It also suits every kind of group. Families like the space and the gentle pace, couples enjoy the quieter beaches, and extended families can spread out under one roof rather than squeezing into a hotel. Many guests find that a villa makes the festive days feel properly special, with a kitchen for your own traditions and room for everyone to gather.</p>
+
+<h2>What Is the Weather Like Over Christmas and New Year?</h2>
+<p>December and January are mild by northern standards. Daytime highs are typically around 20 to 22°C, with cooler evenings, and rain is light and infrequent. The Atlantic is cool at around 19 to 20°C, so swimming is for the brave, but it is easily warm enough for beach walks, lunch outdoors and sunny afternoons on a terrace. The wind can make evenings feel fresher than the thermometer suggests, so pack layers and a light jacket. Our guide to <a href="/blog/fuerteventura-weather-best-time-to-visit">Fuerteventura weather and the best time to visit</a> has a month-by-month view.</p>
+
+<h2>The Festive Calendar: Christmas Eve to Three Kings</h2>
+<p>In Spain the festive season is longer than many visitors expect. Christmas Eve (<em>Nochebuena</em>) is the main family meal, 25 December is a public holiday, and <em>Nochevieja</em>, New Year's Eve, is celebrated late into the night. The season then carries on until <strong>5 and 6 January</strong>, when Spain celebrates the Three Kings (<em>Reyes Magos</em>). For many Spanish children, this is the day for presents.</p>
+<p>Corralejo traditionally holds a <strong>Three Kings parade on the evening of 5 January</strong>. In recent years it has been reported as starting in the early evening and moving through the town towards the old centre, with music, floats, sweets thrown to the crowd and the Kings greeting children in the square. Exact times and routes change from year to year, so check the latest announcement from the La Oliva town hall or ask locally once you arrive. Expect it to be busy, family-friendly and a lot of fun, and arrive early if you want a good view with children.</p>
+<p>Christmas lights and nativity scenes also appear around the island's towns. The programme for Christmas Day, New Year's Eve and other events is usually published close to the dates, so we have kept this guide general. Check local listings nearer the time.</p>
+
+<h2>Eating Out and Eating In</h2>
+<p>Many restaurants in Corralejo open over the holidays, but some close on 24, 25 or 31 December, or offer a set menu, so book ahead for the days you care about. Expect a mix of Canarian dishes, fresh fish and international options. On 6 January the town is often quiet, with some places closed for the public holiday, so have a plan for lunch.</p>
+<p>If you would rather cook, shopping is easy: supermarkets, bakeries and fishmongers are in town, though opening hours are shorter on public holidays, so stock up the day before. Our <a href="/blog/restaurants-corralejo-fuerteventura">guide to restaurants in Corralejo</a> is a good place to start if you want a table somewhere special.</p>
+
+<h2>Things to Do Between the Festivities</h2>
+<ul>
+  <li><strong>Walk the dunes.</strong> The <a href="/blog/corralejo-dunes-natural-park">Corralejo Dunes Natural Park</a> is wonderful in the soft winter light, and a good way to work off a long lunch.</li>
+  <li><strong>Take a boat to Lobos.</strong> The little island is a lovely half-day out, with a gentle walking trail. Check the ferry schedule, as holiday timetables can differ.</li>
+  <li><strong>Watch the watersports.</strong> Winter wind and swell can bring plenty of action for kitesurfers and surfers, which is fun to watch even if you do not join in.</li>
+  <li><strong>Drive to El Cotillo.</strong> The west coast is a lovely place for a late-afternoon walk and sunset.</li>
+  <li><strong>Browse the markets.</strong> Market days and opening times vary, so ask locally what is on during your stay.</li>
+</ul>
+
+<h2>Practical Tips for a Festive Stay</h2>
+<ul>
+  <li><strong>Book early.</strong> Christmas and New Year are among the busiest winter weeks, and the most popular properties fill first.</li>
+  <li><strong>Plan your travel.</strong> Flights and transfers can be busy around the holidays; our guide to <a href="/blog/getting-to-corralejo-airport-transfer-ferry">getting to Corralejo</a> covers the options.</li>
+  <li><strong>Bring a few decorations.</strong> A small string of lights makes a rental feel festive and takes almost no luggage space.</li>
+  <li><strong>Remember public holidays.</strong> Shops, pharmacies and services may have reduced hours on 25 December, 1 January and 6 January.</li>
+  <li><strong>Pack for variety.</strong> Beachwear for sunny afternoons, warm layers for the evening and comfortable walking shoes.</li>
+</ul>
+
+<h2>Why a Villa Works for the Festive Season</h2>
+<p>A villa gives you somewhere to be together without being on top of one another. You can cook a Christmas dinner at your own pace, play games into the evening and let children run around without worrying about a hotel dining room. If you would like to stay on after the holidays, our article on <a href="/blog/winter-sun-long-stay-corralejo">winter sun and long stays in Corralejo</a> explains what a longer winter break looks like.</p>
+<p>You can browse <a href="/villas">our villas in Corralejo</a>, or look at the <a href="/villas/corralejo-villas-with-private-pool">villas with a private pool</a> if you like the idea of a sunny terrace to relax on. Facilities and availability vary by property and date, so check each villa page for details. If you have questions about festive dates, <a href="/contact">get in touch</a> and we will be happy to help.</p>
+<p>Ready for a warmer festive season? <a href="/villas">View our villas and book direct →</a></p>
+    `,
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

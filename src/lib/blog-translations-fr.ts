@@ -1054,5 +1054,56 @@ const fr: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Vaut-il mieux séjourner à El Cotillo ou à Corralejo ?", a: "Cela dépend de vos vacances. Corralejo compte plus de restaurants, de commerces et d'écoles de sports nautiques à pied, tandis qu'El Cotillo est plus calme. Beaucoup de voyageurs logent à Corralejo et visitent El Cotillo en excursion d'une journée." },
     ],
   },
+  "christmas-new-year-corralejo-fuerteventura": {
+    title: "Noël et Nouvel An à Corralejo : des fêtes en villa sous le soleil",
+    metaTitle: "Noël et Nouvel An à Corralejo : guide festif",
+    metaDescription: "Noël ou Nouvel An à Corralejo ? Météo, cortège des Rois mages, repas de fête, idées en famille et pourquoi une villa est la base idéale pour les fêtes.",
+    excerpt: "Troquez le froid et la nuit contre un soleil doux, une ville portuaire animée et le calendrier festif espagnol, qui court jusqu'aux Rois mages le 5 janvier.",
+    content: `<h2>Pourquoi passer Noël à Corralejo ?</h2>
+<p>Si l'idée d'un mois de décembre gris vous donne envie de réserver un vol, <strong>Corralejo</strong> est un excellent endroit pour fêter Noël. La ville reste vivante et accueillante pendant les fêtes, les plages sont là pour de belles promenades et le climat n'a rien à voir avec celui du nord de l'Europe. Vous pouvez savourer un long déjeuner de Noël en terrasse et encore faire une balade sur le sable avant la tombée de la nuit.</p>
+<p>La destination convient à tous les groupes. Les familles apprécient l'espace et le rythme tranquille, les couples les plages plus calmes, et les grandes tribus peuvent se retrouver sous un même toit plutôt que de s'entasser à l'hôtel. Beaucoup de voyageurs trouvent qu'une villa donne aux jours de fête une saveur particulière, avec une cuisine pour leurs propres traditions et de la place pour tout le monde.</p>
+
+<h2>Quel temps fait-il à Noël et au Nouvel An ?</h2>
+<p>Décembre et janvier sont doux comparés au nord de l'Europe. Les maximales tournent généralement autour de 20 à 22 °C, les soirées sont plus fraîches et la pluie est rare et légère. L'Atlantique affiche environ 19 à 20 °C : la baignade est réservée aux courageux, mais il fait largement assez doux pour marcher sur la plage, déjeuner dehors et profiter d'après-midis ensoleillés en terrasse. Le vent peut rendre les soirées plus fraîches que ne l'indique le thermomètre ; prévoyez des couches et une veste légère. Notre guide sur <a href="/blog/fuerteventura-weather-best-time-to-visit">la météo et la meilleure période pour visiter Fuerteventura</a> détaille les mois un par un.</p>
+
+<h2>Le calendrier festif : de Nochebuena aux Rois mages</h2>
+<p>En Espagne, la période des fêtes dure plus longtemps que ne le pensent beaucoup de visiteurs. La veille de Noël (<em>Nochebuena</em>) est le grand repas de famille, le 25 décembre est férié, et la <em>Nochevieja</em>, la Saint-Sylvestre, se fête tard dans la nuit. Les festivités se poursuivent ensuite jusqu'aux <strong>5 et 6 janvier</strong>, jours des Rois mages (<em>Reyes Magos</em>). Pour beaucoup d'enfants espagnols, c'est le jour des cadeaux.</p>
+<p>Corralejo organise traditionnellement un <strong>défilé des Rois mages le soir du 5 janvier</strong>. Ces dernières années, il aurait commencé en début de soirée et traversé la ville en direction du vieux centre, avec musique, chars, bonbons lancés à la foule et les Rois qui accueillent les enfants sur la place. Les horaires et parcours exacts changent d'une année à l'autre : consultez la dernière annonce de la mairie de La Oliva ou renseignez-vous sur place à votre arrivée. Attendez-vous à du monde, à une ambiance familiale et à beaucoup de plaisir ; avec des enfants, arrivez tôt pour avoir une bonne vue.</p>
+<p>Illuminations et crèches ornent aussi les villes de l'île. Le programme de Noël, du Nouvel An et des autres événements est généralement publié peu avant les dates, c'est pourquoi ce guide reste général. Consultez l'agenda local à l'approche du séjour.</p>
+
+<h2>Restaurants et cuisine à la villa</h2>
+<p>De nombreux restaurants de Corralejo ouvrent pendant les fêtes, mais certains ferment les 24, 25 ou 31 décembre ou proposent un menu unique : réservez pour les jours qui comptent. Vous trouverez de la cuisine canarienne, du poisson frais et des options internationales. Le 6 janvier, la ville est souvent calme et certains établissements sont fermés pour le jour férié ; prévoyez votre déjeuner.</p>
+<p>Si vous préférez cuisiner, les courses sont faciles : supermarchés, boulangeries et poissonneries se trouvent en ville, mais les horaires sont plus courts les jours fériés ; faites vos provisions la veille. Notre <a href="/blog/restaurants-corralejo-fuerteventura">guide des restaurants de Corralejo</a> est un bon point de départ si vous cherchez une table d'exception.</p>
+
+<h2>Que faire entre deux festivités</h2>
+<ul>
+  <li><strong>Marcher dans les dunes.</strong> Le <a href="/blog/corralejo-dunes-natural-park">parc naturel des dunes de Corralejo</a> est superbe dans la douce lumière d'hiver, et idéal pour digérer un long repas.</li>
+  <li><strong>Prendre le bateau pour Lobos.</strong> La petite île fait une jolie sortie d'une demi-journée, avec un sentier facile. Vérifiez les horaires du ferry, qui peuvent différer pendant les fêtes.</li>
+  <li><strong>Regarder les sports nautiques.</strong> Le vent et la houle d'hiver apportent beaucoup d'action aux kitesurfeurs et surfeurs, un spectacle agréable même si vous ne participez pas.</li>
+  <li><strong>Rouler jusqu'à El Cotillo.</strong> La côte ouest se prête à une balade en fin d'après-midi et au coucher du soleil.</li>
+  <li><strong>Flâner sur les marchés.</strong> Jours et horaires varient ; renseignez-vous sur place pour la durée de votre séjour.</li>
+</ul>
+
+<h2>Conseils pratiques pour un séjour festif</h2>
+<ul>
+  <li><strong>Réservez tôt.</strong> Noël et le Nouvel An comptent parmi les semaines d'hiver les plus demandées, et les hébergements les plus prisés partent en premier.</li>
+  <li><strong>Préparez votre trajet.</strong> Vols et transferts peuvent être chargés autour des fêtes ; notre guide pour <a href="/blog/getting-to-corralejo-airport-transfer-ferry">venir à Corralejo</a> présente les options.</li>
+  <li><strong>Apportez un peu de décoration.</strong> Une petite guirlande lumineuse crée l'ambiance et ne prend presque pas de place dans la valise.</li>
+  <li><strong>Pensez aux jours fériés.</strong> Commerces, pharmacies et services peuvent avoir des horaires réduits les 25 décembre, 1er et 6 janvier.</li>
+  <li><strong>Variez vos tenues.</strong> Maillot pour les après-midis ensoleillés, couches chaudes pour le soir et chaussures de marche confortables.</li>
+</ul>
+
+<h2>Pourquoi une villa convient aux fêtes</h2>
+<p>Une villa permet d'être ensemble sans être les uns sur les autres. Vous préparez le repas de Noël à votre rythme, jouez en soirée et laissez les enfants courir sans penser à la salle à manger d'un hôtel. Si vous souhaitez prolonger votre séjour après les fêtes, notre article sur <a href="/blog/winter-sun-long-stay-corralejo">le soleil d'hiver et les longs séjours à Corralejo</a> explique à quoi ressemble une escapade hivernale plus longue.</p>
+<p>Parcourez <a href="/villas">nos villas à Corralejo</a> ou découvrez les <a href="/villas/corralejo-villas-with-private-pool">villas avec piscine privée</a> si l'idée d'une terrasse ensoleillée vous séduit. Les équipements et disponibilités varient selon le bien et la date : consultez la page de chaque villa. Pour toute question sur les dates des fêtes, <a href="/contact">contactez-nous</a>, nous serons ravis de vous aider.</p>
+<p>Prêt pour des fêtes plus chaudes ? <a href="/villas">Découvrez nos villas et réservez en direct →</a></p>`,
+    faqs: [
+      { q: "Fait-il assez chaud à Corralejo à Noël ?", a: "Les maximales sont généralement de 20 à 22 °C, avec des soirées plus fraîches et ventées. Il fait doux et ensoleillé pour marcher sur la plage et déjeuner dehors, mais la mer est fraîche, autour de 19 à 20 °C." },
+      { q: "Quand a lieu le défilé des Rois mages à Corralejo ?", a: "Traditionnellement le soir du 5 janvier. Les horaires et parcours changent chaque année ; consultez la dernière annonce de la mairie de La Oliva ou renseignez-vous sur place." },
+      { q: "Les restaurants sont-ils ouverts à Noël et au Nouvel An à Corralejo ?", a: "Beaucoup le sont, mais certains ferment ou proposent un menu unique les 24, 25 et 31 décembre et les jours fériés. Réservez à l'avance pour les dates importantes." },
+      { q: "Faut-il réserver tôt pour Noël à Corralejo ?", a: "Oui. Noël et le Nouvel An comptent parmi les périodes d'hiver les plus demandées, et les hébergements les plus populaires sont réservés en premier." },
+      { q: "Les magasins sont-ils ouverts les jours fériés ?", a: "De nombreux commerces et services ont des horaires réduits les 25 décembre, 1er et 6 janvier ; faites vos courses et achats essentiels la veille." },
+    ],
+  },
 };
 export default fr;
