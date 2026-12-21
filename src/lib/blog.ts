@@ -1657,6 +1657,68 @@ export const blogPosts: BlogPost[] = [
 <p>Ready for a warmer festive season? <a href="/villas">View our villas and book direct →</a></p>
     `,
   },
+  {
+    slug: "corralejo-carnival-guide",
+    title: "Corralejo Carnival: How to Enjoy Fuerteventura's Biggest Party",
+    metaTitle: "Corralejo Carnival Guide: Dates, Events & Villa Stays",
+    metaDescription: "Planning to visit Corralejo Carnival? Learn what to expect, typical dates, the main parade, the Sardine Burial and why a villa is a smart base for the party.",
+    excerpt: "Each late winter, Corralejo trades its relaxed beach rhythm for sequins, samba and street parties. Here is how the carnival works and how to plan your stay.",
+    date: "2026-12-21",
+    category: "Travel Tips",
+    heroImage: "https://pnkxfbsjd3gpupqs.public.blob.vercel-storage.com/header-1.jpg",
+    heroAlt: "Sunny Corralejo coastline in Fuerteventura, a lively base for the town's late-winter carnival",
+    readTime: 6,
+    tags: ["Carnival", "Corralejo", "events", "winter sun", "Fuerteventura festivals", "villa holidays"],
+    faqs: [
+      { q: "When is Corralejo Carnival 2027?", a: "The 2027 programme had not been published at the time of writing. The 2026 edition ran from about 5 to 15 March, and one regional outlet gave 28 February as the start. Check the La Oliva town hall announcements before you book." },
+      { q: "Do I need a costume for Corralejo Carnival?", a: "It is not compulsory, but dressing up is part of the fun. Even a cheap wig, mask or a bit of glitter helps you join in." },
+      { q: "Is Corralejo Carnival free?", a: "The street parties and parades are generally free to watch, while the evening galas usually need a paid ticket. Check the official programme for details." },
+      { q: "Is Corralejo Carnival suitable for children?", a: "Yes. There is a daytime carnival and a children's queen gala, and the atmosphere is friendly. The late-night events are better suited to adults." },
+      { q: "How do I get around during the carnival?", a: "The main street, Avenida Nuestra Señora del Carmen, is closed to traffic in the afternoon on parade days. Arrive early, walk where you can and plan taxis well in advance, as they can be slow." },
+    ],
+    content: `
+<h2>What Is Corralejo Carnival?</h2>
+<p>Spain's carnival season is celebrated across the Canary Islands, and <strong>Corralejo Carnival</strong> is one of the liveliest events on Fuerteventura. For a couple of weeks, the town is full of costumes, music, dancing and street parties. It is loud, colourful and very local, and it is a wonderful way to see another side of a destination best known for beaches and watersports.</p>
+<p>The carnival is organised by the La Oliva town council and usually follows a theme. The 2026 edition, for example, was dedicated to Latin America. Even if you do not speak Spanish, you will have no trouble joining in: the atmosphere is welcoming, and visitors are very much part of the crowd.</p>
+
+<h2>When Does It Take Place?</h2>
+<p>Carnival in Corralejo normally falls in late winter, between late February and mid-March, but the dates change each year. The 2026 programme ran from roughly <strong>5 to 15 March</strong>, although one regional outlet reported a start on 28 February. At the time of writing, the official 2027 programme had not been published, and sources disagree on the likely window, so treat any date you see online as provisional.</p>
+<p>The safest approach is to pick a flexible week in late February or March, then check the announcements from the La Oliva town hall once they are released. Our <a href="/blog/fuerteventura-weather-best-time-to-visit">guide to Fuerteventura weather</a> will help you plan what to pack for that time of year.</p>
+
+<h2>The Main Events</h2>
+<p>The programme changes from year to year, but the 2026 edition gives a good picture of what to expect:</p>
+<ul>
+  <li><strong>Opening speech and parade.</strong> The carnival begins with the pregón and an inaugural parade through town.</li>
+  <li><strong>Queen election galas.</strong> There are separate galas for the adult and children's queens, with elaborate costumes. These are usually ticketed.</li>
+  <li><strong>Daytime carnival.</strong> A relaxed, family-friendly day of costumes and music, ideal if you are travelling with children.</li>
+  <li><strong>Carrera Carnavalera.</strong> A fun run through the old town in fancy dress, with prizes for the best costumes.</li>
+  <li><strong>Murgas marathon and dance galas.</strong> Satirical song groups and dance performances are a big part of Canarian carnival tradition.</li>
+  <li><strong>The grand parade.</strong> Known as the Cabalgata or Coso Carnavalero, this is the highlight, with floats and dancers moving along the main street in the late afternoon and evening.</li>
+  <li><strong>The Burial of the Sardine.</strong> The closing event, a mock funeral procession and burning of a giant sardine, which in Corralejo is followed by fireworks.</li>
+</ul>
+
+<h2>Tips for Enjoying the Parade</h2>
+<ul>
+  <li><strong>Arrive early.</strong> The main street, Avenida Nuestra Señora del Carmen, is closed to traffic in the afternoon on parade days, and the best viewing spots fill up.</li>
+  <li><strong>Dress up.</strong> A costume is not compulsory, but even a wig, mask or glitter makes you feel part of it.</li>
+  <li><strong>Go on foot.</strong> Public transport or a short walk is usually easier than driving, and taxis can be slow when the streets are busy.</li>
+  <li><strong>Keep valuables safe.</strong> As at any big event, carry only what you need and keep phones and wallets secure.</li>
+  <li><strong>Check the programme.</strong> Times and routes can change, so confirm details with the town hall on the day.</li>
+</ul>
+
+<h2>Beyond the Carnival: Make the Most of the Trip</h2>
+<p>Late winter is a pleasant time to be in Fuerteventura. Days are mild, the wind keeps kitesurfers busy and the island is quieter than in summer. Between carnival events you can walk the <a href="/blog/corralejo-dunes-natural-park">Corralejo Dunes Natural Park</a>, take the ferry to Lobos, or drive to El Cotillo for sunset. If you enjoy a late night out, plan a slower morning the next day, and keep your itinerary light on carnival days.</p>
+<p>If you would like ideas for the rest of your stay, our guide to <a href="/blog/things-to-do-corralejo">things to do in Corralejo</a> is a good place to start, and our article on <a href="/blog/winter-sun-long-stay-corralejo">winter sun and long stays</a> is useful if you want to extend your trip.</p>
+
+<h2>Planning Your Carnival Stay</h2>
+<p>A little preparation goes a long way. Decide first whether you want to be in the middle of the action or a short drive away: the parade route runs through the heart of town, so staying nearby means you can walk back after the fireworks, while a quieter location gives you peace at night. Book flights and transfers early, as Corralejo is busier during carnival weeks, and our guide to <a href="/blog/getting-to-corralejo-airport-transfer-ferry">getting to Corralejo</a> explains the airport and ferry options. Pack layers for breezy evenings, comfortable shoes for standing and walking, and a small bag for essentials. Finally, keep a little flexibility in your plans: the exact programme is only confirmed shortly before the event, and a relaxed itinerary lets you follow whichever events appeal most.</p>
+
+<h2>Why a Villa Is a Smart Base for Carnival</h2>
+<p>Carnival days can be long. A villa gives you somewhere to get ready, store costumes and decorations, and retreat to when you want a break from the crowds. You can cook an early dinner before the parade, gather your group in one place and come back to a quiet space afterwards. It is also a practical choice for families, with room for children to nap or play between events.</p>
+<p>Carnival is a busy time for the town, so it is wise to book early and to confirm your dates once the programme is announced. You can browse <a href="/villas">our villas in Corralejo</a> or look at the <a href="/villas/corralejo-villas-with-private-pool">villas with a private pool</a>. Facilities and availability vary by property and date, so check each villa page for details, or <a href="/contact">get in touch</a> and we will be glad to help.</p>
+<p>Ready to join the party? <a href="/villas">View our villas and book direct →</a></p>
+    `,
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

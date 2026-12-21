@@ -1097,5 +1097,58 @@ const es: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "¿Abren las tiendas en festivos?", a: "Muchas tiendas y servicios tienen horario reducido el 25 de diciembre, el 1 y el 6 de enero, así que haga la compra y lo esencial el día anterior." },
     ],
   },
+  "corralejo-carnival-guide": {
+    title: "Carnaval de Corralejo: cómo disfrutar de la mayor fiesta de Fuerteventura",
+    metaTitle: "Carnaval de Corralejo: fechas, eventos y villas",
+    metaDescription: "¿Quieres vivir el Carnaval de Corralejo? Descubre qué esperar, las fechas habituales, la gran cabalgata, el Entierro de la Sardina y por qué una villa es la mejor base.",
+    excerpt: "Cada final de invierno, Corralejo cambia su ritmo playero por lentejuelas, samba y fiestas en la calle. Así funciona el carnaval y cómo planificar tu estancia.",
+    content: `<h2>¿Qué es el Carnaval de Corralejo?</h2>
+<p>La temporada de carnaval se vive en todas las Islas Canarias, y el <strong>Carnaval de Corralejo</strong> es una de las fiestas más animadas de Fuerteventura. Durante un par de semanas, el pueblo se llena de disfraces, música, baile y fiestas en la calle. Es ruidoso, colorido y muy local, y una forma estupenda de conocer otra cara de un destino famoso por sus playas y deportes acuáticos.</p>
+<p>El carnaval lo organiza el Ayuntamiento de La Oliva y suele tener una temática. La edición de 2026, por ejemplo, estuvo dedicada a Latinoamérica. Aunque no hables español, no tendrás problema para unirte: el ambiente es acogedor y los visitantes forman parte de la multitud.</p>
+
+<h2>¿Cuándo se celebra?</h2>
+<p>El carnaval de Corralejo suele caer a finales del invierno, entre finales de febrero y mediados de marzo, pero las fechas cambian cada año. El programa de 2026 se desarrolló aproximadamente del <strong>5 al 15 de marzo</strong>, aunque un medio regional indicó el inicio el 28 de febrero. Cuando escribimos esto, el programa oficial de 2027 no se había publicado y las fuentes no coinciden en las fechas probables, así que considera provisional cualquier fecha que veas en internet.</p>
+<p>Lo más seguro es elegir una semana flexible a finales de febrero o en marzo y comprobar los anuncios del Ayuntamiento de La Oliva cuando se publiquen. Nuestra <a href="/blog/fuerteventura-weather-best-time-to-visit">guía del tiempo en Fuerteventura</a> te ayudará a decidir qué llevar en esa época.</p>
+
+<h2>Los eventos principales</h2>
+<p>El programa cambia de un año a otro, pero la edición de 2026 da una buena idea de lo que esperar:</p>
+<ul>
+  <li><strong>Pregón y desfile inaugural.</strong> El carnaval arranca con el pregón y un desfile por el pueblo.</li>
+  <li><strong>Galas de elección de reinas.</strong> Hay galas separadas para la reina adulta y la infantil, con elaborados trajes. Suelen requerir entrada.</li>
+  <li><strong>Carnaval de día.</strong> Una jornada tranquila y familiar de disfraces y música, ideal si viajas con niños.</li>
+  <li><strong>Carrera Carnavalera.</strong> Una carrera divertida por el casco antiguo, disfrazados, con premios a los mejores disfraces.</li>
+  <li><strong>Maratón de murgas y galas de baile.</strong> Las murgas satíricas y las actuaciones de baile son parte esencial de la tradición carnavalera canaria.</li>
+  <li><strong>La gran cabalgata.</strong> Conocida como Cabalgata o Coso Carnavalero, es el plato fuerte, con carrozas y bailarines por la calle principal a última hora de la tarde y por la noche.</li>
+  <li><strong>El Entierro de la Sardina.</strong> El acto de cierre: un cortejo fúnebre burlesco y la quema de una sardina gigante, que en Corralejo termina con fuegos artificiales.</li>
+</ul>
+
+<h2>Consejos para disfrutar del desfile</h2>
+<ul>
+  <li><strong>Llega pronto.</strong> La avenida Nuestra Señora del Carmen se corta al tráfico por la tarde los días de desfile y los mejores sitios se llenan.</li>
+  <li><strong>Disfrázate.</strong> No es obligatorio, pero incluso una peluca, una máscara o purpurina te hacen sentir parte de la fiesta.</li>
+  <li><strong>Ve a pie.</strong> El transporte público o un paseo corto suele ser más fácil que conducir, y los taxis pueden tardar cuando las calles están llenas.</li>
+  <li><strong>Cuida tus objetos de valor.</strong> Como en cualquier gran evento, lleva solo lo necesario y guarda bien el móvil y la cartera.</li>
+  <li><strong>Revisa el programa.</strong> Los horarios y recorridos pueden cambiar, confírmalos con el Ayuntamiento el mismo día.</li>
+</ul>
+
+<h2>Más allá del carnaval: aprovecha el viaje</h2>
+<p>El final del invierno es una época agradable en Fuerteventura. Los días son suaves, el viento mantiene ocupados a los kitesurfistas y la isla está más tranquila que en verano. Entre los actos del carnaval puedes pasear por el <a href="/blog/corralejo-dunes-natural-park">Parque Natural de las Dunas de Corralejo</a>, tomar el ferry a Lobos o conducir a El Cotillo para ver el atardecer. Si te gusta trasnochar, planifica una mañana tranquila al día siguiente y no cargues el itinerario los días de carnaval.</p>
+<p>Si buscas ideas para el resto de tu estancia, nuestra guía de <a href="/blog/things-to-do-corralejo">qué hacer en Corralejo</a> es un buen punto de partida, y nuestro artículo sobre <a href="/blog/winter-sun-long-stay-corralejo">sol de invierno y estancias largas</a> te servirá si quieres alargar el viaje.</p>
+
+<h2>Cómo planificar tu estancia de carnaval</h2>
+<p>Un poco de preparación ayuda mucho. Decide primero si quieres estar en el centro de la acción o a poca distancia en coche: el recorrido del desfile atraviesa el corazón del pueblo, así que alojarte cerca te permite volver a pie tras los fuegos artificiales, mientras que una zona más tranquila te da descanso por la noche. Reserva vuelos y traslados con antelación, porque Corralejo está más concurrido en las semanas de carnaval; nuestra guía para <a href="/blog/getting-to-corralejo-airport-transfer-ferry">llegar a Corralejo</a> explica las opciones de aeropuerto y ferry. Lleva capas para las tardes con viento, calzado cómodo para estar de pie y caminar, y una bolsa pequeña para lo esencial. Y deja margen en tus planes: el programa exacto se confirma poco antes del evento, y un itinerario flexible te permite seguir los actos que más te atraigan.</p>
+
+<h2>Por qué una villa es una buena base para el carnaval</h2>
+<p>Los días de carnaval pueden ser largos. Una villa te da un lugar donde prepararte, guardar disfraces y adornos y retirarte cuando quieras descansar de la multitud. Puedes cenar pronto antes del desfile, reunir al grupo en un mismo sitio y volver después a un espacio tranquilo. También es una opción práctica para familias, con espacio para que los niños duerman o jueguen entre actos.</p>
+<p>El carnaval es una época de mucho movimiento en el pueblo, así que conviene reservar con antelación y confirmar las fechas cuando se anuncie el programa. Puedes ver <a href="/villas">nuestras villas en Corralejo</a> o las <a href="/villas/corralejo-villas-with-private-pool">villas con piscina privada</a>. Las instalaciones y la disponibilidad varían según la propiedad y la fecha, así que consulta la página de cada villa o <a href="/contact">ponte en contacto con nosotros</a> y te ayudaremos encantados.</p>
+<p>¿Listo para unirte a la fiesta? <a href="/villas">Ver nuestras villas y reservar directamente →</a></p>`,
+    faqs: [
+      { q: "¿Cuándo es el Carnaval de Corralejo 2027?", a: "Cuando escribimos este artículo, el programa de 2027 aún no se había publicado. La edición de 2026 se celebró aproximadamente del 5 al 15 de marzo, y un medio regional daba el 28 de febrero como inicio. Consulta los anuncios del Ayuntamiento de La Oliva antes de reservar." },
+      { q: "¿Necesito disfraz para el Carnaval de Corralejo?", a: "No es obligatorio, pero disfrazarse forma parte de la diversión. Incluso una peluca barata, una máscara o un poco de purpurina te ayudan a unirte a la fiesta." },
+      { q: "¿Es gratis el Carnaval de Corralejo?", a: "Las fiestas en la calle y los desfiles suelen poder verse gratis, mientras que las galas de noche normalmente requieren entrada de pago. Consulta el programa oficial." },
+      { q: "¿Es adecuado el Carnaval de Corralejo para niños?", a: "Sí. Hay un carnaval de día y una gala de elección de la reina infantil, y el ambiente es amable. Los eventos de madrugada son más adecuados para adultos." },
+      { q: "¿Cómo me desplazo durante el carnaval?", a: "La calle principal, la avenida Nuestra Señora del Carmen, se corta al tráfico por la tarde los días de desfile. Llega pronto, camina siempre que puedas y pide los taxis con antelación, porque pueden tardar." },
+    ],
+  },
 };
 export default es;

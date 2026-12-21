@@ -1130,5 +1130,58 @@ const nl: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Zijn winkels open op feestdagen?", a: "Veel winkels en diensten hebben op 25 december, 1 januari en 6 januari kortere openingstijden; doe boodschappen en andere essentials de dag ervoor." },
     ],
   },
+  "corralejo-carnival-guide": {
+    title: "Carnaval in Corralejo: zo geniet je van het grootste feest van Fuerteventura",
+    metaTitle: "Carnaval Corralejo: data, optocht en villaverblijf",
+    metaDescription: "Carnaval in Corralejo bezoeken? Lees wat je kunt verwachten, de gebruikelijke data, de grote optocht, de Begrafenis van de Sardine en waarom een villa ideaal is.",
+    excerpt: "Elk jaar aan het einde van de winter ruilt Corralejo zijn relaxte strandritme in voor pailletten, samba en straatfeesten. Zo werkt het carnaval en zo plan je je verblijf.",
+    content: `<h2>Wat is het carnaval in Corralejo?</h2>
+<p>Het carnavalsseizoen wordt op alle Canarische Eilanden gevierd, en het <strong>carnaval in Corralejo</strong> is een van de levendigste feesten van Fuerteventura. Een paar weken lang staat het stadje vol kostuums, muziek, dans en straatfeesten. Het is luid, kleurrijk en heel lokaal, en een prachtige manier om een andere kant te zien van een bestemming die vooral bekend is om stranden en watersport.</p>
+<p>Het carnaval wordt georganiseerd door de gemeente La Oliva en heeft meestal een thema. De editie van 2026 was bijvoorbeeld gewijd aan Latijns-Amerika. Ook zonder Spaans kom je er makkelijk tussen: de sfeer is gastvrij en bezoekers horen er gewoon bij.</p>
+
+<h2>Wanneer vindt het plaats?</h2>
+<p>Het carnaval in Corralejo valt normaal gesproken aan het einde van de winter, tussen eind februari en half maart, maar de data veranderen elk jaar. Het programma van 2026 liep van ongeveer <strong>5 tot 15 maart</strong>, hoewel een regionaal medium 28 februari als start noemde. Op het moment van schrijven was het officiële programma voor 2027 nog niet gepubliceerd en spreken de bronnen elkaar tegen over de waarschijnlijke periode, dus beschouw elke datum online als voorlopig.</p>
+<p>De veiligste aanpak is een flexibele week eind februari of in maart te kiezen en daarna de aankondigingen van de gemeente La Oliva te volgen. Onze <a href="/blog/fuerteventura-weather-best-time-to-visit">gids over het weer op Fuerteventura</a> helpt je bij het inpakken voor die periode.</p>
+
+<h2>De belangrijkste evenementen</h2>
+<p>Het programma verschilt per jaar, maar de editie van 2026 geeft een goed beeld van wat je kunt verwachten:</p>
+<ul>
+  <li><strong>Openingsspeech en optocht.</strong> Het carnaval begint met de pregón en een openingsoptocht door het stadje.</li>
+  <li><strong>Galaavonden voor de koninginnenverkiezing.</strong> Er zijn aparte gala's voor de koningin van de volwassenen en van de kinderen, met uitbundige kostuums. Meestal is een kaartje nodig.</li>
+  <li><strong>Carnaval overdag.</strong> Een relaxte, gezinsvriendelijke dag vol kostuums en muziek, ideaal met kinderen.</li>
+  <li><strong>Carrera Carnavalera.</strong> Een verkleedloop door de oude kern, met prijzen voor de beste kostuums.</li>
+  <li><strong>Murga-marathon en dansgala's.</strong> Satirische zanggroepen en dansoptredens horen vast bij de Canarische carnavalstraditie.</li>
+  <li><strong>De grote optocht.</strong> De Cabalgata of Coso Carnavalero is het hoogtepunt, met praalwagens en dansers over de hoofdstraat aan het eind van de middag en 's avonds.</li>
+  <li><strong>De Begrafenis van de Sardine.</strong> Het slotevenement: een schertsende rouwstoet en het verbranden van een gigantische sardine, in Corralejo gevolgd door vuurwerk.</li>
+</ul>
+
+<h2>Tips voor de optocht</h2>
+<ul>
+  <li><strong>Kom vroeg.</strong> De Avenida Nuestra Señora del Carmen is op optochtdagen in de middag afgesloten voor verkeer en de beste plekken lopen snel vol.</li>
+  <li><strong>Verkleed je.</strong> Een kostuum is niet verplicht, maar zelfs een pruik, masker of glitter laat je erbij horen.</li>
+  <li><strong>Ga te voet.</strong> Openbaar vervoer of een korte wandeling is meestal makkelijker dan autorijden, en taxi's zijn traag als de straten vol zijn.</li>
+  <li><strong>Let op je spullen.</strong> Neem, zoals bij elk groot evenement, alleen mee wat nodig is en berg telefoon en portemonnee veilig op.</li>
+  <li><strong>Check het programma.</strong> Tijden en routes kunnen wijzigen, bevestig details op de dag zelf bij de gemeente.</li>
+</ul>
+
+<h2>Meer dan carnaval: haal het meeste uit je reis</h2>
+<p>Het einde van de winter is een prettige tijd op Fuerteventura. De dagen zijn mild, de wind houdt de kitesurfers bezig en het eiland is rustiger dan in de zomer. Tussen de carnavalsevenementen door wandel je door het <a href="/blog/corralejo-dunes-natural-park">natuurpark Dunas de Corralejo</a>, neem je de veerboot naar Lobos of rijd je naar El Cotillo voor de zonsondergang. Hou je van laat uitgaan, plan dan een rustige ochtend erna en houd je programma op carnavalsdagen licht.</p>
+<p>Wil je meer ideeën voor de rest van je verblijf? Onze gids met <a href="/blog/things-to-do-corralejo">activiteiten in Corralejo</a> is een goed begin, en ons artikel over <a href="/blog/winter-sun-long-stay-corralejo">wintervakantie en langere verblijven</a> helpt als je je reis wilt verlengen.</p>
+
+<h2>Je carnavalsverblijf plannen</h2>
+<p>Een beetje voorbereiding helpt enorm. Bepaal eerst of je midden in de actie wilt zitten of liever een stukje rijden verderop: de route van de optocht loopt door het hart van het stadje, dus wie dichtbij verblijft loopt na het vuurwerk terug, terwijl een rustigere locatie 's nachts rust geeft. Boek vluchten en transfers vroeg, want Corralejo is drukker in de carnavalsweken; onze gids over <a href="/blog/getting-to-corralejo-airport-transfer-ferry">de reis naar Corralejo</a> legt de opties met luchthaven en veerboot uit. Neem laagjes mee voor winderige avonden, comfortabele schoenen om te staan en te lopen en een kleine tas voor de essentie. Blijf tot slot flexibel: het exacte programma wordt pas kort voor het evenement bevestigd, en met een ontspannen planning kun je de onderdelen kiezen die je het meest aanspreken.</p>
+
+<h2>Waarom een villa een slimme uitvalsbasis is voor carnaval</h2>
+<p>Carnavalsdagen kunnen lang duren. Een villa geeft je een plek om je klaar te maken, kostuums en versiering op te bergen en terug te trekken als je even rust van de drukte wilt. Je kunt vroeg eten vóór de optocht, je groep op één plek verzamelen en daarna terugkeren naar een rustige ruimte. Ook voor gezinnen is het praktisch, met ruimte voor kinderen om tussen de evenementen te slapen of te spelen.</p>
+<p>Carnaval is een drukke tijd voor het stadje, dus boek op tijd en bevestig je data zodra het programma bekend is. Bekijk <a href="/villas">onze villa's in Corralejo</a> of de <a href="/villas/corralejo-villas-with-private-pool">villa's met privézwembad</a>. Voorzieningen en beschikbaarheid verschillen per woning en datum, dus check de pagina van elke villa of <a href="/contact">neem contact met ons op</a>, we helpen je graag.</p>
+<p>Klaar om mee te feesten? <a href="/villas">Bekijk onze villa's en boek direct →</a></p>`,
+    faqs: [
+      { q: "Wanneer is het carnaval in Corralejo in 2027?", a: "Op het moment van schrijven was het programma voor 2027 nog niet gepubliceerd. De editie van 2026 liep van ongeveer 5 tot 15 maart, en een regionaal medium noemde 28 februari als begin. Controleer de aankondigingen van de gemeente La Oliva voordat je boekt." },
+      { q: "Heb ik een verkleedoutfit nodig voor het carnaval in Corralejo?", a: "Het is niet verplicht, maar verkleden hoort bij de lol. Zelfs een goedkope pruik, een masker of wat glitter helpt je om mee te doen." },
+      { q: "Is het carnaval in Corralejo gratis?", a: "De straatfeesten en optochten zijn meestal gratis te bekijken, terwijl de galaavonden doorgaans een betaald kaartje vereisen. Bekijk het officiële programma voor details." },
+      { q: "Is het carnaval in Corralejo geschikt voor kinderen?", a: "Ja. Er is een carnaval overdag en een gala voor de verkiezing van de kinderkoningin, en de sfeer is gemoedelijk. De late evenementen zijn geschikter voor volwassenen." },
+      { q: "Hoe kom ik rond tijdens het carnaval?", a: "De hoofdstraat, Avenida Nuestra Señora del Carmen, is op optochtdagen in de middag afgesloten voor verkeer. Kom vroeg, loop waar je kunt en bestel taxi's ruim van tevoren, want die kunnen traag zijn." },
+    ],
+  },
 };
 export default nl;

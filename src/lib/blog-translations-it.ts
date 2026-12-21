@@ -1085,5 +1085,58 @@ const it: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "I negozi sono aperti nei giorni festivi?", a: "Molti negozi e servizi hanno orari ridotti il 25 dicembre, il 1° e il 6 gennaio: fate la spesa e comprate l'essenziale il giorno prima." },
     ],
   },
+  "corralejo-carnival-guide": {
+    title: "Carnevale di Corralejo: come vivere la più grande festa di Fuerteventura",
+    metaTitle: "Carnevale di Corralejo: date, eventi e ville",
+    metaDescription: "Vuoi vivere il Carnevale di Corralejo? Cosa aspettarsi, date abituali, la grande sfilata, la Sepoltura della Sardina e perché una villa è la base ideale.",
+    excerpt: "Ogni fine inverno Corralejo scambia il ritmo rilassato da spiaggia con paillettes, samba e feste in strada. Ecco come funziona il carnevale e come organizzare il soggiorno.",
+    content: `<h2>Che cos'è il Carnevale di Corralejo?</h2>
+<p>La stagione del carnevale si celebra in tutte le Isole Canarie, e il <strong>Carnevale di Corralejo</strong> è una delle feste più vivaci di Fuerteventura. Per un paio di settimane la città si riempie di costumi, musica, balli e feste in strada. È rumoroso, colorato e molto locale, un modo splendido per scoprire un altro volto di una destinazione nota soprattutto per spiagge e sport acquatici.</p>
+<p>Il carnevale è organizzato dal comune di La Oliva e di solito ha un tema. L'edizione 2026, per esempio, era dedicata all'America Latina. Anche se non parli spagnolo, ti unirai senza problemi: l'atmosfera è accogliente e i visitatori fanno parte della folla.</p>
+
+<h2>Quando si svolge?</h2>
+<p>Il carnevale di Corralejo cade di norma a fine inverno, tra fine febbraio e metà marzo, ma le date cambiano ogni anno. Il programma 2026 si è svolto circa dal <strong>5 al 15 marzo</strong>, anche se un mezzo regionale indicava l'inizio al 28 febbraio. Al momento della stesura il programma ufficiale 2027 non era stato pubblicato e le fonti non concordano sul periodo probabile, quindi considera provvisoria ogni data trovata online.</p>
+<p>La scelta più sicura è una settimana flessibile a fine febbraio o a marzo, controllando poi gli annunci del comune di La Oliva. La nostra <a href="/blog/fuerteventura-weather-best-time-to-visit">guida al meteo a Fuerteventura</a> ti aiuterà a decidere cosa mettere in valigia per quel periodo.</p>
+
+<h2>Gli eventi principali</h2>
+<p>Il programma cambia di anno in anno, ma l'edizione 2026 dà un'idea chiara di cosa aspettarsi:</p>
+<ul>
+  <li><strong>Discorso inaugurale e sfilata.</strong> Il carnevale si apre con il pregón e una sfilata per il paese.</li>
+  <li><strong>Gale per l'elezione delle regine.</strong> Ci sono gale separate per la regina adulta e per quella dei bambini, con costumi elaborati. Di solito sono a pagamento.</li>
+  <li><strong>Carnevale diurno.</strong> Una giornata rilassata e adatta alle famiglie, tra costumi e musica, ideale con i bambini.</li>
+  <li><strong>Carrera Carnavalera.</strong> Una corsa in maschera nel centro storico, con premi per i costumi migliori.</li>
+  <li><strong>Maratona di murgas e gale di ballo.</strong> I gruppi satirici di canto e gli spettacoli di danza sono parte essenziale della tradizione carnevalesca canaria.</li>
+  <li><strong>La grande sfilata.</strong> Chiamata Cabalgata o Coso Carnavalero, è il momento clou, con carri e ballerini lungo la via principale nel tardo pomeriggio e in serata.</li>
+  <li><strong>La Sepoltura della Sardina.</strong> L'evento conclusivo: un finto corteo funebre e il rogo di una sardina gigante, seguito a Corralejo dai fuochi d'artificio.</li>
+</ul>
+
+<h2>Consigli per godersi la sfilata</h2>
+<ul>
+  <li><strong>Arriva presto.</strong> L'avenida Nuestra Señora del Carmen è chiusa al traffico nel pomeriggio nei giorni di sfilata e i posti migliori si riempiono.</li>
+  <li><strong>Travestiti.</strong> Il costume non è obbligatorio, ma anche una parrucca, una maschera o del glitter ti fanno sentire parte della festa.</li>
+  <li><strong>Vai a piedi.</strong> Mezzi pubblici o una breve passeggiata sono di solito più semplici dell'auto, e i taxi possono essere lenti con le strade affollate.</li>
+  <li><strong>Proteggi gli oggetti di valore.</strong> Come in ogni grande evento, porta con te solo il necessario e tieni al sicuro telefono e portafoglio.</li>
+  <li><strong>Controlla il programma.</strong> Orari e percorsi possono cambiare, conferma i dettagli con il comune il giorno stesso.</li>
+</ul>
+
+<h2>Oltre il carnevale: sfrutta al meglio il viaggio</h2>
+<p>La fine dell'inverno è un momento piacevole a Fuerteventura. Le giornate sono miti, il vento tiene occupati i kitesurfer e l'isola è più tranquilla che in estate. Tra un evento e l'altro puoi passeggiare nel <a href="/blog/corralejo-dunes-natural-park">Parco Naturale delle Dune di Corralejo</a>, prendere il traghetto per Lobos o raggiungere El Cotillo per il tramonto. Se ami fare tardi, prevedi una mattina tranquilla il giorno dopo e non riempire il programma nei giorni di carnevale.</p>
+<p>Per altre idee sul resto del soggiorno, la nostra guida alle <a href="/blog/things-to-do-corralejo">cose da fare a Corralejo</a> è un buon punto di partenza, e il nostro articolo su <a href="/blog/winter-sun-long-stay-corralejo">sole d'inverno e soggiorni lunghi</a> è utile se vuoi prolungare il viaggio.</p>
+
+<h2>Organizzare il soggiorno di carnevale</h2>
+<p>Un po' di preparazione fa la differenza. Decidi prima se vuoi stare nel cuore dell'azione o a pochi minuti d'auto: il percorso della sfilata attraversa il centro, quindi alloggiare vicino permette di rientrare a piedi dopo i fuochi d'artificio, mentre una zona più tranquilla garantisce notti serene. Prenota voli e trasferimenti presto, perché Corralejo è più affollata nelle settimane di carnevale; la nostra guida su <a href="/blog/getting-to-corralejo-airport-transfer-ferry">come arrivare a Corralejo</a> spiega le opzioni di aeroporto e traghetto. Metti in valigia strati per le serate ventose, scarpe comode per stare in piedi e camminare, e una borsa piccola per l'essenziale. Infine, mantieni un po' di flessibilità: il programma esatto viene confermato poco prima dell'evento, e un itinerario rilassato ti permette di seguire gli appuntamenti che ti attirano di più.</p>
+
+<h2>Perché una villa è una buona base per il carnevale</h2>
+<p>Le giornate di carnevale possono essere lunghe. Una villa offre un posto dove prepararsi, tenere costumi e decorazioni e ritirarsi quando serve una pausa dalla folla. Puoi cenare presto prima della sfilata, riunire il gruppo in un solo luogo e tornare poi in uno spazio tranquillo. È anche una scelta pratica per le famiglie, con spazio perché i bambini riposino o giochino tra un evento e l'altro.</p>
+<p>Il carnevale è un periodo intenso per la città, quindi conviene prenotare presto e confermare le date quando il programma viene annunciato. Scopri <a href="/villas">le nostre ville a Corralejo</a> o le <a href="/villas/corralejo-villas-with-private-pool">ville con piscina privata</a>. Servizi e disponibilità variano in base alla proprietà e alla data, quindi consulta la pagina di ogni villa oppure <a href="/contact">contattaci</a>: saremo felici di aiutarti.</p>
+<p>Pronto a unirti alla festa? <a href="/villas">Scopri le nostre ville e prenota direttamente →</a></p>`,
+    faqs: [
+      { q: "Quando si svolge il Carnevale di Corralejo 2027?", a: "Al momento della stesura il programma 2027 non era stato pubblicato. L'edizione 2026 si è svolta circa dal 5 al 15 marzo, e un mezzo regionale indicava il 28 febbraio come inizio. Controlla gli annunci del comune di La Oliva prima di prenotare." },
+      { q: "Serve un costume per il Carnevale di Corralejo?", a: "Non è obbligatorio, ma travestirsi fa parte del divertimento. Anche una parrucca economica, una maschera o un po' di glitter aiutano a entrare nello spirito." },
+      { q: "Il Carnevale di Corralejo è gratuito?", a: "Le feste in strada e le sfilate di solito si possono vedere gratis, mentre le gale serali richiedono in genere un biglietto. Consulta il programma ufficiale." },
+      { q: "Il Carnevale di Corralejo è adatto ai bambini?", a: "Sì. C'è un carnevale diurno e una gala per l'elezione della regina dei bambini, e l'atmosfera è cordiale. Gli eventi a tarda ora sono più adatti agli adulti." },
+      { q: "Come ci si muove durante il carnevale?", a: "La via principale, l'avenida Nuestra Señora del Carmen, è chiusa al traffico nel pomeriggio nei giorni di sfilata. Arriva presto, vai a piedi quando puoi e prenota i taxi con anticipo, perché possono essere lenti." },
+    ],
+  },
 };
 export default it;
