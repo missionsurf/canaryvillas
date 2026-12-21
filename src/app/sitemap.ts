@@ -40,8 +40,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...LOCALES.map((loc) => ({ url: `${BASE}/${loc}/blog`, lastModified: new Date("2026-11-10"), changeFrequency: "weekly" as const, priority: 0.75 })),
     { url: `${BASE}/villas/beachfront-villas-fuerteventura`, lastModified: VILLAS_UPDATED, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/villas/kitesurfing-accommodation-corralejo`, lastModified: VILLAS_UPDATED, changeFrequency: "monthly", priority: 0.85 },
+    ...LOCALES.map((loc) => ({ url: `${BASE}/${loc}/villas/kitesurfing-accommodation-corralejo`, lastModified: VILLAS_UPDATED, changeFrequency: "monthly" as const, priority: 0.75 })),
     { url: `${BASE}/villas/corralejo-villas-with-private-pool`, lastModified: VILLAS_UPDATED, changeFrequency: "monthly", priority: 0.85 },
+    ...LOCALES.map((loc) => ({ url: `${BASE}/${loc}/villas/corralejo-villas-with-private-pool`, lastModified: VILLAS_UPDATED, changeFrequency: "monthly" as const, priority: 0.75 })),
     { url: `${BASE}/contact`, lastModified: SITE_LAUNCH, changeFrequency: "monthly", priority: 0.5 },
+    ...LOCALES.map((loc) => ({ url: `${BASE}/${loc}/contact`, lastModified: SITE_LAUNCH, changeFrequency: "monthly" as const, priority: 0.4 })),
     ...villaUrls,
     ...blogUrls,
   ];
