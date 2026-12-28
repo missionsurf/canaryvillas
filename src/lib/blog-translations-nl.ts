@@ -1183,5 +1183,60 @@ const nl: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "Hoe kom ik rond tijdens het carnaval?", a: "De hoofdstraat, Avenida Nuestra Señora del Carmen, is op optochtdagen in de middag afgesloten voor verkeer. Kom vroeg, loop waar je kunt en bestel taxi's ruim van tevoren, want die kunnen traag zijn." },
     ],
   },
+  "private-pool-villa-fuerteventura-guide": {
+    title: "Villa's met privézwembad op Fuerteventura: dit controleer je voor je boekt",
+    metaTitle: "Villa met privézwembad Fuerteventura: boekgids",
+    metaDescription: "Een villa met privézwembad op Fuerteventura? Dit vraag je over verwarming, wind, veiligheid en schaduw en zo kies je de juiste villa voor jouw gezelschap.",
+    excerpt: "Een privézwembad maakt een villavakantie moeiteloos, maar niet elk zwembad past bij elke reis. Wat je vraagt, wat je kunt verwachten en hoe je kiest.",
+    content: `<h2>Waarom een privézwembad op Fuerteventura zo geliefd is</h2>
+<p>Fuerteventura heeft enkele van de mooiste stranden van Europa, dus je vraagt je misschien af waarom je ook nog een zwembad zou willen. Het antwoord is vooral gemak en privacy. De Atlantische Oceaan is verfrissend in plaats van warm en het noorden van het eiland staat bekend om zijn wind. Een zwembad op je eigen terras biedt een beschutte plek om te zwemmen, met de kinderen te spelen en af te koelen tussen strandtrips door, zonder een tas te hoeven pakken of een ligbed te zoeken.</p>
+<p>Voor gezinnen en groepen verandert het ook het ritme van de dag. Ontbijt, een duik, een rustige lunch en een middagzwempartij vinden allemaal op een paar stappen van de keuken plaats. Overweeg je verschillende manieren van overnachten? Ons artikel over <a href="/blog/villa-vs-hotel-fuerteventura">villa of hotel op Fuerteventura</a> vergelijkt beide uitgebreider.</p>
+
+<h2>Zwembad of zee: welke temperaturen kun je verwachten?</h2>
+<p>Lucht- en zeetemperaturen wisselen door het jaar en gepubliceerde cijfers verschillen enigszins per bron, dus beschouw ze als bij benadering. Winterdagen op Fuerteventura liggen meestal rond de 20 tot 21 °C, met het koelste weer in januari. In de zomer liggen de dagtemperaturen doorgaans rond de 27 °C. De zee is aan het eind van de winter het koudst, met ongeveer 18 °C, en aan het eind van de zomer het warmst, rond de 22 tot 23 °C.</p>
+<p>Een onverwarmd zwembad voelt in de zomer en het vroege najaar meestal prettig aan en in de winter en het vroege voorjaar frisser. Sommige villa's bieden misschien zwembadverwarming en andere niet, dus vraag het vóór het boeken in plaats van het aan te nemen. Onze <a href="/blog/fuerteventura-weather-best-time-to-visit">gids over het weer en de beste reistijd voor Fuerteventura</a> gaat maand voor maand langs.</p>
+
+<h2>Vragen om te stellen voordat je boekt</h2>
+<p>Niet elk zwembad past bij elke vakantie. Met een korte checklist vergelijk je accommodaties beter:</p>
+<ul>
+  <li><strong>Is het zwembad privé of gedeeld?</strong> "Privézwembad" hoort te betekenen dat alleen jouw gezelschap het gebruikt. Controleer de pagina van de villa.</li>
+  <li><strong>Is het verwarmd?</strong> Dit is vooral belangrijk als je tussen november en april reist. Staat het er niet bij, vraag het dan na.</li>
+  <li><strong>Hoe is het beschermd tegen wind?</strong> Een ommuurd of beschut terras maakt in een winderige hoek van het eiland een groot verschil.</li>
+  <li><strong>Is er een hek of veiligheidspoortje?</strong> Onmisbaar als je met peuters of jonge kinderen reist.</li>
+  <li><strong>Hoe diep is het en is er een ondiep deel?</strong> Handig voor kinderen en minder zekere zwemmers.</li>
+  <li><strong>Is er schaduw?</strong> De zon is ook in de winter sterk, dus een overdekte zitplek is een echte meerwaarde.</li>
+  <li><strong>Wie doet het onderhoud?</strong> Vraag naar het onderhoud en wat er gebeurt als er tijdens je verblijf een probleem is.</li>
+</ul>
+<p>De voorzieningen verschillen per villa, dus lees altijd de afzonderlijke beschrijving. Staat iets er niet bij, <a href="/contact">neem dan contact met ons op</a>, dan zoeken we het graag uit.</p>
+
+<h2>De juiste zwembadvilla voor jouw gezelschap kiezen</h2>
+<p><strong>Gezinnen met jonge kinderen</strong> willen een veilige toegang, een ondiep deel en een terras dat vanuit de keuken makkelijk in de gaten te houden is. Onze gids over <a href="/blog/family-holidays-fuerteventura">gezinsvakanties op Fuerteventura</a> bevat meer ideeën voor de dagen buiten het zwembad.</p>
+<p><strong>Koppels</strong> zoeken vaak een rustige, schaduwrijke buitenruimte en een plek voor een drankje bij zonsondergang. <strong>Vriendengroepen en grote families</strong> hebben meestal veel zitplekken en ruimte om buiten te eten nodig, en een locatie waar geluid de buren niet stoort.</p>
+<p><strong>Watersportliefhebbers</strong> zijn blij met het zwembad na een dag op het water, om het zout af te spoelen en vermoeide armen te laten rusten. Toch telt de locatie voor jou zwaarder dan het zwembad: dicht bij je school of strand verblijven bespaart elke dag tijd.</p>
+
+<h2>Veilig en comfortabel bij het zwembad</h2>
+<ul>
+  <li><strong>Houd kinderen altijd in het oog.</strong> Een privézwembad heeft geen badmeester, dus er moet altijd een volwassene meekijken.</li>
+  <li><strong>Bescherm je tegen de zon.</strong> De Canarische zon is sterk en de bries laat het koeler aanvoelen dan het is. Smeer met een hoge beschermingsfactor, draag een hoed en neem pauzes in de schaduw.</li>
+  <li><strong>Spoel af en droog af.</strong> Zand van het strand of de duinen belandt makkelijk in het zwembad; even afspoelen voor je erin gaat houdt het schoner.</li>
+  <li><strong>Houd rekening met de buren.</strong> Houd het 's avonds rustig, want villa's liggen vaak in woonwijken.</li>
+  <li><strong>Volg de huisregels van de villa.</strong> Die kunnen gaan over tijden, glas bij het zwembad en het gebruik van afdekking of verwarming.</li>
+</ul>
+
+<h2>Zwembaddagen combineren met de stranden van Corralejo</h2>
+<p>Een van de fijnste dingen aan een villa in dit deel van het eiland is dat je niet hoeft te kiezen. Corralejo ligt dicht bij de duinen, de stadsstranden en de haven met boten naar Lobos, zodat je de ochtend op het zand en de middag bij je eigen zwembad kunt doorbrengen. Op winderigere dagen, wanneer de stranden guur kunnen zijn, is het zwembad je beschutte alternatief. Een goed ritme is vroeg erop uit gaan, als de stranden rustiger zijn, en terugkeren voor de lunch en een duik terwijl de zon het sterkst is.</p>
+<p>Veel gasten plannen per week één grote uitstap en één zwembaddag, zodat een langere vakantie ontspannen aanvoelt in plaats van gejaagd.</p>
+
+<h2>Klaar om je zwembadvilla te vinden?</h2>
+<p>Begin met <a href="/villas/corralejo-villas-with-private-pool">onze villa's in Corralejo met privézwembad</a> en vergelijk ze daarna met de rest van <a href="/villas">onze villacollectie</a>. Details over het zwembad, de slaapplekken en de beschikbaarheid verschillen per accommodatie en datum, dus bekijk elke pagina voordat je beslist, of <a href="/contact">neem contact op</a> als je hulp wilt bij het kiezen.</p>
+<p>Stel je een ochtendduik en een lange lunch op je eigen terras voor. <a href="/villas">Bekijk onze villa's en boek direct →</a></p>`,
+    faqs: [
+      { q: "Zijn privézwembaden bij villa's op Fuerteventura verwarmd?", a: "Dat hangt af van de accommodatie. Sommige villa's bieden misschien zwembadverwarming, andere niet. Check de villapagina of vraag het vóór het boeken, vooral bij winterreizen." },
+      { q: "Is een privézwembad het waard met zulke mooie stranden?", a: "Veel gasten vinden van wel. Het biedt op winderige dagen een beschutte plek om te zwemmen, is handig met jonge kinderen en maakt ontspannen middagen zonder strandtas mogelijk." },
+      { q: "Hoe warm is de zee op Fuerteventura?", a: "Aan het eind van de winter is het met ongeveer 18 °C het koudst en aan het eind van de zomer met rond de 22 tot 23 °C het warmst. De cijfers verschillen licht per bron, dus het zijn schattingen." },
+      { q: "Is een privézwembad veilig voor jonge kinderen?", a: "Alleen met constant toezicht van een volwassene. Zoek naar een hek of veiligheidspoortje en een ondiep deel en check op de villapagina wat er aanwezig is." },
+      { q: "Wanneer boek ik het best een villa met privézwembad?", a: "Populaire accommodaties zijn het eerst vol in schoolvakanties, met kerst en in de zomer. Boek dus zo vroeg mogelijk en check de beschikbaarheid op elke villapagina." },
+    ],
+  },
 };
 export default nl;

@@ -1150,5 +1150,60 @@ const es: Record<string, { title: string; metaTitle: string; metaDescription: st
       { q: "¿Cómo me desplazo durante el carnaval?", a: "La calle principal, la avenida Nuestra Señora del Carmen, se corta al tráfico por la tarde los días de desfile. Llega pronto, camina siempre que puedas y pide los taxis con antelación, porque pueden tardar." },
     ],
   },
+  "private-pool-villa-fuerteventura-guide": {
+    title: "Villas con piscina privada en Fuerteventura: qué comprobar antes de reservar",
+    metaTitle: "Villas con piscina privada Fuerteventura: guía",
+    metaDescription: "¿Piensas en una villa con piscina privada en Fuerteventura? Descubre qué preguntar sobre calefacción, viento, seguridad y sombra, y cómo elegir la ideal para tu grupo.",
+    excerpt: "Una piscina privada hace que las vacaciones en villa sean muy cómodas, pero no toda piscina encaja con cada viaje. Qué preguntar, qué esperar y cómo elegir.",
+    content: `<h2>Por qué una piscina privada atrae tanto en Fuerteventura</h2>
+<p>Fuerteventura tiene algunas de las playas más bonitas de Europa, así que es lógico preguntarse para qué querrías una piscina. La respuesta tiene que ver con la comodidad y la intimidad. El Atlántico es fresco más que cálido y el norte de la isla es famoso por su viento, de modo que una piscina en tu propia terraza te da un lugar resguardado para nadar, jugar con los niños y refrescarte entre excursiones a la playa, sin preparar la bolsa ni buscar una tumbona.</p>
+<p>Para familias y grupos también cambia el ritmo del día. El desayuno, el baño, una comida tranquila y un chapuzón por la tarde ocurren a pocos pasos de la cocina. Si estás comparando formas de alojarte, nuestro artículo sobre <a href="/blog/villa-vs-hotel-fuerteventura">villa o hotel en Fuerteventura</a> compara ambas opciones con más detalle.</p>
+
+<h2>Piscina o mar: qué temperaturas esperar</h2>
+<p>Las temperaturas del aire y del mar varían a lo largo del año y las cifras publicadas difieren ligeramente según la fuente, así que tómalas como aproximadas. Los días de invierno en Fuerteventura rondan los 20 a 21 °C, con el tiempo más fresco en enero. En verano, las máximas diurnas rondan los 27 °C. El mar está más frío a finales de invierno, con unos 18 °C, y más cálido a finales de verano, con unos 22 a 23 °C.</p>
+<p>Una piscina sin climatizar suele resultar agradable en verano y a comienzos del otoño, y más fresca en invierno y principios de primavera. Algunas villas pueden ofrecer calefacción para la piscina y otras no, así que conviene preguntar antes de reservar en lugar de darlo por hecho. Nuestra <a href="/blog/fuerteventura-weather-best-time-to-visit">guía del clima y la mejor época para visitar Fuerteventura</a> repasa el año mes a mes.</p>
+
+<h2>Preguntas que conviene hacer antes de reservar</h2>
+<p>No todas las piscinas encajan con todas las vacaciones. Una lista breve te ayudará a comparar bien las propiedades:</p>
+<ul>
+  <li><strong>¿La piscina es privada o compartida?</strong> «Piscina privada» debería significar que solo la usa tu grupo. Comprueba la ficha de la villa.</li>
+  <li><strong>¿Está climatizada?</strong> Importa sobre todo si viajas entre noviembre y abril. Si no se indica, pregunta.</li>
+  <li><strong>¿Cómo está protegida del viento?</strong> Una terraza con muros o resguardada marca una gran diferencia en un rincón ventoso de la isla.</li>
+  <li><strong>¿Tiene valla o puerta de seguridad?</strong> Imprescindible si viajas con niños pequeños.</li>
+  <li><strong>¿Qué profundidad tiene y hay zona poco profunda?</strong> Útil para niños y para quienes nadan con menos seguridad.</li>
+  <li><strong>¿Hay sombra?</strong> El sol es fuerte incluso en invierno, así que una zona cubierta para sentarse es un gran plus.</li>
+  <li><strong>¿Quién se encarga del mantenimiento?</strong> Pregunta por el mantenimiento y por qué ocurre si hay un problema durante tu estancia.</li>
+</ul>
+<p>Las instalaciones cambian de una villa a otra, así que lee siempre cada ficha y, si algo no aparece, <a href="/contact">contacta con nosotros</a> y lo consultaremos encantados.</p>
+
+<h2>Cómo elegir la villa con piscina para tu grupo</h2>
+<p><strong>Las familias con niños pequeños</strong> querrán un acceso seguro, una zona poco profunda y una terraza fácil de vigilar desde la cocina. Nuestra guía de <a href="/blog/family-holidays-fuerteventura">vacaciones en familia en Fuerteventura</a> tiene más ideas para los días fuera de la piscina.</p>
+<p><strong>Las parejas</strong> suelen buscar un espacio exterior tranquilo y con sombra y un lugar donde tomar algo al atardecer. <strong>Los grupos de amigos o las familias numerosas</strong> normalmente necesitan muchos asientos, espacio para comer fuera y una ubicación donde el ruido no moleste a los vecinos.</p>
+<p><strong>Los aficionados a los deportes acuáticos</strong> agradecerán la piscina tras un día en el agua para quitarse la sal y descansar los brazos. Aun así, para vosotros la ubicación pesa más que la piscina: alojarse cerca de la escuela o de la playa ahorra tiempo cada día.</p>
+
+<h2>Seguridad y comodidad junto a la piscina</h2>
+<ul>
+  <li><strong>Vigila a los niños en todo momento.</strong> Una piscina privada no tiene socorrista, así que siempre debe haber un adulto pendiente.</li>
+  <li><strong>Protégete del sol.</strong> El sol canario es fuerte y la brisa hace que parezca más fresco de lo que es. Usa protector solar de factor alto, sombrero y descansa a la sombra.</li>
+  <li><strong>Aclárate y sécate.</strong> La arena de la playa o de las dunas acaba en la piscina; una ducha rápida antes del baño la mantiene más limpia.</li>
+  <li><strong>Respeta a los vecinos.</strong> Baja el volumen por la noche, ya que las villas suelen estar en zonas residenciales.</li>
+  <li><strong>Sigue las normas de la casa.</strong> Pueden incluir horarios, el uso de vidrio junto a la piscina o el manejo de cubiertas y calefacción.</li>
+</ul>
+
+<h2>Combinar días de piscina con las playas de Corralejo</h2>
+<p>Una de las mejores cosas de una villa en esta parte de la isla es que no tienes que elegir. Corralejo está cerca de las dunas, de las playas del pueblo y del puerto con barcos a Lobos, así que puedes pasar la mañana en la arena y la tarde en tu propia piscina. En los días de más viento, cuando las playas pueden ser duras, la piscina se convierte en tu alternativa resguardada. Un buen ritmo es salir temprano, cuando las playas están más tranquilas, y volver a comer y bañarte mientras el sol aprieta más.</p>
+<p>A muchos huéspedes les gusta planificar una gran excursión y un día de piscina por semana, lo que hace que unas vacaciones largas resulten relajadas y sin prisas.</p>
+
+<h2>¿Listo para encontrar tu villa con piscina?</h2>
+<p>Empieza por <a href="/villas/corralejo-villas-with-private-pool">nuestras villas en Corralejo con piscina privada</a> y compáralas con el resto de <a href="/villas">nuestra colección de villas</a>. Los datos de la piscina, la distribución de camas y la disponibilidad varían según la propiedad y la fecha, así que revisa cada ficha antes de decidir o <a href="/contact">ponte en contacto</a> si quieres ayuda para acotar la elección.</p>
+<p>Imagina un baño por la mañana y una larga comida en tu propia terraza. <a href="/villas">Ver nuestras villas y reservar directamente →</a></p>`,
+    faqs: [
+      { q: "¿Están climatizadas las piscinas privadas de las villas en Fuerteventura?", a: "Depende de la propiedad. Algunas villas pueden ofrecer calefacción para la piscina y otras no, así que consulta la ficha o pregunta antes de reservar, sobre todo si viajas en invierno." },
+      { q: "¿Merece la pena una piscina privada con playas tan buenas?", a: "A muchos huéspedes les parece que sí. Ofrece un lugar resguardado para nadar los días de viento, una opción cómoda para niños pequeños y una tarde relajada sin bolsa de playa." },
+      { q: "¿Qué temperatura tiene el mar en Fuerteventura?", a: "Está más frío, con unos 18 °C, a finales de invierno y más cálido, con unos 22 a 23 °C, a finales de verano. Las cifras varían ligeramente según la fuente, así que son aproximadas." },
+      { q: "¿Es segura una piscina privada para niños pequeños?", a: "Solo con supervisión adulta constante. Busca valla o puerta de seguridad y una zona poco profunda, y revisa en la ficha de la villa qué incluye." },
+      { q: "¿Cuándo debo reservar una villa con piscina privada?", a: "Las propiedades más solicitadas se reservan primero en vacaciones escolares, Navidad y verano, así que reserva con la mayor antelación posible y comprueba la disponibilidad en cada ficha." },
+    ],
+  },
 };
 export default es;
