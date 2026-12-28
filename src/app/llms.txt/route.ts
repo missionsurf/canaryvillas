@@ -72,6 +72,9 @@ ${blogLines}
 
 - Homepage: https://www.canaryvillas.com
 - All Villas: https://www.canaryvillas.com/villas
+- Beachfront Villas: https://www.canaryvillas.com/villas/beachfront-villas-fuerteventura
+- Kitesurfing Accommodation: https://www.canaryvillas.com/villas/kitesurfing-accommodation-corralejo
+- Villas with Private Pool & Jacuzzi: https://www.canaryvillas.com/villas/corralejo-villas-with-private-pool
 - Blog / Travel Guide: https://www.canaryvillas.com/blog
 - Contact: https://www.canaryvillas.com/contact
 - Privacy Policy: https://www.canaryvillas.com/privacy
