@@ -42,6 +42,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/villas/kitesurfing-accommodation-corralejo`, lastModified: VILLAS_UPDATED, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/villas/corralejo-villas-with-private-pool`, lastModified: VILLAS_UPDATED, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE}/contact`, lastModified: SITE_LAUNCH, changeFrequency: "monthly", priority: 0.5 },
+    ...LOCALES.map((loc) => ({ url: `${BASE}/${loc}/contact`, lastModified: SITE_LAUNCH, changeFrequency: "monthly" as const, priority: 0.45 })),
     ...villaUrls,
     ...blogUrls,
   ];
